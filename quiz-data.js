@@ -841,6 +841,146 @@ const GNS_DATA = {
       choices: ["True", "False"],
       answer: 0,
       explanation: "True! The very first aim of GAD on Slide 12 is to 'Achieve gender equality as a fundamental value that should be reflected in development choices.'"
+    },
+    {
+      id: 61,
+      topic: "ga-levels",
+      type: "mcq",
+      question: "What does the acronym GMEF stand for, and which agency developed it?",
+      choices: [
+        "Gender Mainstreaming Evaluation Framework — Philippine Commission on Women (PCW)",
+        "Gender Matrix for Economic Forecasting — Department of Finance",
+        "Global Maternal Equality Fund — World Health Organization",
+        "Gender Monitoring and Empowerment Form — Local Government Units"
+      ],
+      answer: 0,
+      explanation: "Deck 6, Slide 9 lists PCW's Gender Mainstreaming Evaluation Framework (GMEF) as an organization/institution-level gender analysis tool."
+    },
+    {
+      id: 62,
+      topic: "ga-levels",
+      type: "mcq",
+      question: "The 'GeRL Ka Ba Self Assessment' tool is used at the organization/institution level to assess:",
+      choices: [
+        "Household food rationing practices",
+        "Gender-responsive Local Government Units (LGUs)",
+        "Private hospital birthing costs",
+        "Individual 24-hour leisure schedules"
+      ],
+      answer: 1,
+      explanation: "Deck 6, Slide 9 lists 'Gender-responsive LGUs (GeRL Ka Ba Self Assessment)' under the Organization or Institution level of gender analysis."
+    },
+    {
+      id: 63,
+      topic: "ga-levels",
+      type: "mcq",
+      question: "What does GAM stand for, and at which level of gender analysis is it used?",
+      choices: [
+        "Gender Analysis Matrix — Household and community level",
+        "Gender Action Model — Project or program level",
+        "Global Advocacy Mechanism — Organization or institution level",
+        "Gender Assessment Manual — National legislative level"
+      ],
+      answer: 0,
+      explanation: "GAM stands for Gender Analysis Matrix, used at the Household and Community level alongside Gender gaps and the 24-hour activity profile."
+    },
+    {
+      id: 64,
+      topic: "ga-levels",
+      type: "mcq",
+      question: "In Step 3 of Situational Analysis (differential access to resources), which factors are listed as affecting women's access to a birthing facility (and why some still prefer hilots)?",
+      choices: [
+        "Availability of a birthing facility, access road, money, woman's level of education, and knowledge/information",
+        "Tax rates, internet speed, and social media access",
+        "Only the woman's age and marital status",
+        "Hospital branding and television advertisements"
+      ],
+      answer: 0,
+      explanation: "Deck 6, Slides 13–14 highlight 5 factors affecting access to a birthing facility: availability of facility, access road (e.g., muddy roads/broken bridges), money, woman's level of education, and knowledge/information."
+    },
+    {
+      id: 65,
+      topic: "ga-questions",
+      type: "mcq",
+      question: "Under Roles & Responsibilities at the household level (food security and nutrition), which specific nutritional states are examined?",
+      choices: [
+        "Only whether the household owns farmland",
+        "Who is hungry, food insecure, undernourished, overnourished, or micro-nutrient deficient—and why",
+        "Only the total monthly grocery bill",
+        "Only infant birth weights"
+      ],
+      answer: 1,
+      explanation: "Deck 6, Slide 23 asks: Who is hungry? Who is food insecure? Who is undernourished? Who is overnourished? Who is micro-nutrient deficient? And why?"
+    },
+    {
+      id: 66,
+      topic: "ga-questions",
+      type: "mcq",
+      question: "Asking questions about productive and reproductive activities helps understand all of the following EXCEPT:",
+      choices: [
+        "What women and men do in their daily or routine activities",
+        "The distribution of work inside and outside the house",
+        "The time, effort, tedium, and results of activities",
+        "National import and export tariff policies"
+      ],
+      answer: 3,
+      explanation: "Deck 6, Slide 19 lists 5 things productive/reproductive questions help understand: daily/routine activities, distribution of work inside & outside the house, time & effort spent, tedium of activities, and results of activities."
+    },
+    {
+      id: 67,
+      topic: "ga-tools",
+      type: "mcq",
+      question: "When assessing vulnerability to hunger, food insecurity, or malnutrition under 'Capacities & Vulnerabilities', which factors should be considered?",
+      choices: [
+        "Individual food consumption (quality & quantity), food preparation/processing practices, physical activity levels, seasonality, and specific food requirements",
+        "Only average national rainfall",
+        "Only the number of supermarkets in the province",
+        "Only household electricity consumption"
+      ],
+      answer: 0,
+      explanation: "Deck 6, Slide 32 lists: individual food consumption (quality and quantity), food preparation and processing practices, physical activity levels, seasonality, and specific food requirements."
+    },
+    {
+      id: 68,
+      topic: "ga-tools",
+      type: "mcq",
+      question: "Under 'Tools & Methods' when conducting a gender analysis, why is it important to have a diverse team (e.g., women interviewing women and men facilitating all-men discussions when appropriate)?",
+      choices: [
+        "To reflect stakeholder diversity and ensure data collection is safe, perceived as safe, and effective",
+        "To double the cost of the survey",
+        "To prevent qualitative data from being recorded",
+        "To avoid consulting community stakeholders"
+      ],
+      answer: 0,
+      explanation: "Deck 6, Slide 37 stresses that data collection must be safe (and perceived as safe) and that teams should reflect stakeholder diversity, allowing women to interview women and men to facilitate all-men discussions when appropriate and effective."
+    },
+    {
+      id: 69,
+      topic: "other-core",
+      type: "mcq",
+      question: "Gender Sensitivity includes understanding how gender roles are socially constructed and incorporates what type of analysis to raise awareness of obstacles to gender equality?",
+      choices: [
+        "Cross-cultural analysis",
+        "Financial ratio analysis",
+        "Genetic analysis",
+        "Market share analysis"
+      ],
+      answer: 0,
+      explanation: "Deck 7, Slide 3 states that Gender Sensitivity understands how gender roles are socially constructed and 'incorporates a cross-cultural analysis to raise awareness of obstacles for gender equality.'"
+    },
+    {
+      id: 70,
+      topic: "other-gad",
+      type: "mcq",
+      question: "Under Substantive Equality (Magna Carta of Women), what do 'de jure' and 'de facto' equality mean?",
+      choices: [
+        "De jure = equality in law; De facto = equality in practice/reality (alongside equality in outcomes)",
+        "De jure = equality at home; De facto = equality at work",
+        "De jure = temporary equality; De facto = optional equality",
+        "De jure = equality for men; De facto = equality for women"
+      ],
+      answer: 0,
+      explanation: "Deck 7, Slide 8 explains that Substantive Equality encompasses de jure equality (in law), de facto equality (in actual practice/reality), and equality in outcomes."
     }
   ],
 
@@ -954,6 +1094,21 @@ const GNS_DATA = {
       topic: "other-gad",
       front: "5 Aims of GAD",
       back: "1. Achieve gender equality as a fundamental value in development choices\n2. Transform society's social, economic, & political structures\n3. Question validity of ascribed gender roles\n4. Contend women are active agents (not passive recipients)\n5. Stress women organizing & participating in politics to strengthen legal rights"
+    },
+    {
+      topic: "ga-levels",
+      front: "Key Gender Analysis Acronyms (GAM, HGDG, GMEF, GeRL Ka Ba)",
+      back: "• GAM = Gender Analysis Matrix (Household/Community)\n• HGDG = Harmonized GAD Guidelines (Project/Program)\n• GMEF = PCW's Gender Mainstreaming Evaluation Framework (Org/Institution)\n• GeRL Ka Ba = Gender-responsive LGUs Self Assessment (Org/Institution)"
+    },
+    {
+      topic: "ga-levels",
+      front: "5 Factors Affecting Women's Access to a Birthing Facility (Step 3)",
+      back: "1. Availability of a birthing facility\n2. Access road\n3. Money\n4. Woman's level of education\n5. Knowledge / Information"
+    },
+    {
+      topic: "other-gad",
+      front: "De Jure vs. De Facto Equality (Substantive Equality)",
+      back: "• De jure = equality in law (on paper / statutes)\n• De facto = equality in practice / actual reality\n• Substantive Equality (Magna Carta of Women) requires BOTH + equality in outcomes."
     }
   ],
 
