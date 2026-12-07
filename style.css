@@ -694,6 +694,137 @@ button {
   margin: 0;
 }
 
+/* Answer Key */
+.search-input {
+  flex: 1;
+  min-width: 160px;
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.94rem;
+}
+
+.search-input:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 1px;
+}
+
+.ak-count {
+  margin: 0 0 10px 4px;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.ak-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ak-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 15px 15px 12px;
+  box-shadow: var(--shadow);
+}
+
+.ak-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.ak-num {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--text-muted);
+}
+
+.ak-question {
+  margin: 0 0 10px;
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.ak-choices {
+  list-style: none;
+  margin: 0 0 10px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.ak-choices li {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  padding: 4px 8px;
+  border-radius: 8px;
+  background: var(--surface-2);
+}
+
+.ak-dropdown {
+  border-top: 1px solid var(--border);
+  padding-top: 8px;
+}
+
+.ak-dropdown summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--primary);
+  padding: 6px 4px;
+  user-select: none;
+}
+
+.ak-dropdown summary::-webkit-details-marker {
+  display: none;
+}
+
+.ak-dropdown summary::after {
+  content: "▾";
+  font-size: 0.95rem;
+  transition: transform 0.2s;
+}
+
+.ak-dropdown[open] summary::after {
+  transform: rotate(180deg);
+}
+
+.ak-answer-body {
+  margin-top: 6px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--success-soft);
+  border: 1px solid var(--success);
+}
+
+.ak-correct-line {
+  margin: 0 0 5px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--success);
+}
+
+.ak-explanation {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--text);
+}
+
 /* Reviewer */
 .reviewer-intro {
   margin-bottom: 14px;

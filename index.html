@@ -136,6 +136,27 @@
       <p id="fcMastery" class="fc-mastery">Mastered: 0 / 22</p>
     </section>
 
+    <!-- ==================== ANSWER KEY VIEW ==================== -->
+    <section id="view-answerkey" class="view" aria-label="Answer Key">
+      <div class="control-card">
+        <div class="mode-row">
+          <input
+            id="akSearch"
+            class="search-input"
+            type="search"
+            placeholder="Search questions or keywords..."
+            aria-label="Search answer key"
+          />
+          <button id="akToggleAllBtn" class="chip-btn">👁 Show All</button>
+        </div>
+        <div id="akTopicPills" class="topic-scroll" aria-label="Filter answer key by topic"></div>
+      </div>
+      <p id="akCount" class="ak-count">Showing 70 questions</p>
+      <div id="answerKeyList" class="ak-list">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
     <!-- ==================== REVIEWER VIEW ==================== -->
     <section id="view-reviewer" class="view" aria-label="Study Reviewer">
       <div class="reviewer-intro">
@@ -157,6 +178,10 @@
     <button class="nav-item" data-view="flashcards">
       <span class="nav-icon">🃏</span>
       <span class="nav-label">Flashcards</span>
+    </button>
+    <button class="nav-item" data-view="answerkey">
+      <span class="nav-icon">🔑</span>
+      <span class="nav-label">Answers</span>
     </button>
     <button class="nav-item" data-view="reviewer">
       <span class="nav-icon">📖</span>

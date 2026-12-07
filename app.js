@@ -18,7 +18,11 @@
     fcTopic: "all",
     fcDeck: [],
     fcIndex: 0,
-    fcKnown: []
+    fcKnown: [],
+    // Answer Key
+    akTopic: "all",
+    akQuery: "",
+    akShowAll: false
   };
 
   // DOM Elements
@@ -395,6 +399,83 @@
     $("fcMastery").textContent = `Mastered: ${state.fcKnown.length} / ${GNS_DATA.flashcards.length}`;
   }
 
+  // ==================== ANSWER KEY ====================
+  function buildAkTopicPills() {
+    const container = $("akTopicPills");
+    const pills = [
+      { id: "all", label: `All (${GNS_DATA.questions.length})` },
+      { id: "deck6", label: "Deck 6" },
+      { id: "deck7", label: "Deck 7" },
+      ...GNS_DATA.topics.map((t) => ({ id: t.id, label: t.short }))
+    ];
+    container.innerHTML = "";
+    pills.forEach((p) => {
+      const btn = document.createElement("button");
+      btn.className = "topic-pill" + (state.akTopic === p.id ? " active" : "");
+      btn.textContent = p.label;
+      btn.addEventListener("click", () => {
+        state.akTopic = p.id;
+        buildAkTopicPills();
+        renderAnswerKey();
+      });
+      container.appendChild(btn);
+    });
+  }
+
+  function renderAnswerKey() {
+    const list = $("answerKeyList");
+    let items = GNS_DATA.questions;
+
+    if (state.akTopic === "deck6") {
+      const ids = new Set(GNS_DATA.topics.filter((t) => t.deck === "Deck 6").map((t) => t.id));
+      items = items.filter((q) => ids.has(q.topic));
+    } else if (state.akTopic === "deck7") {
+      const ids = new Set(GNS_DATA.topics.filter((t) => t.deck === "Deck 7").map((t) => t.id));
+      items = items.filter((q) => ids.has(q.topic));
+    } else if (state.akTopic !== "all") {
+      items = items.filter((q) => q.topic === state.akTopic);
+    }
+
+    const qStr = state.akQuery.trim().toLowerCase();
+    if (qStr) {
+      items = items.filter(
+        (q) =>
+          q.question.toLowerCase().includes(qStr) ||
+          q.explanation.toLowerCase().includes(qStr) ||
+          q.choices.some((c) => c.toLowerCase().includes(qStr))
+      );
+    }
+
+    $("akCount").textContent = `Showing ${items.length} of ${GNS_DATA.questions.length} questions`;
+    list.innerHTML = "";
+
+    const letters = ["A", "B", "C", "D"];
+    items.forEach((q) => {
+      const card = document.createElement("article");
+      card.className = "ak-card";
+      const choicesHtml = q.choices
+        .map((c, idx) => `<li><strong>${letters[idx] || idx + 1}.</strong> ${escapeHtml(c)}</li>`)
+        .join("");
+
+      card.innerHTML = `
+        <div class="ak-head">
+          <span class="ak-num">Q${q.id}</span>
+          <span class="topic-tag">${escapeHtml(getTopicName(q.topic))}</span>
+        </div>
+        <p class="ak-question">${escapeHtml(q.question)}</p>
+        <ul class="ak-choices">${choicesHtml}</ul>
+        <details class="ak-dropdown" ${state.akShowAll ? "open" : ""}>
+          <summary>Show Answer &amp; Explanation</summary>
+          <div class="ak-answer-body">
+            <p class="ak-correct-line">✓ ${letters[q.answer] || q.answer + 1}. ${escapeHtml(q.choices[q.answer])}</p>
+            <p class="ak-explanation">${escapeHtml(q.explanation)}</p>
+          </div>
+        </details>
+      `;
+      list.appendChild(card);
+    });
+  }
+
   // ==================== REVIEWER ====================
   function renderReviewer() {
     const list = $("reviewerList");
@@ -556,6 +637,21 @@
       persist();
       initFlashcards(false);
     });
+
+    // Answer Key
+    $("akSearch").addEventListener("input", (e) => {
+      state.akQuery = e.target.value;
+      renderAnswerKey();
+    });
+
+    $("akToggleAllBtn").addEventListener("click", () => {
+      state.akShowAll = !state.akShowAll;
+      $("akToggleAllBtn").classList.toggle("active", state.akShowAll);
+      $("akToggleAllBtn").textContent = state.akShowAll ? "🙈 Hide All" : "👁 Show All";
+      document.querySelectorAll("#answerKeyList .ak-dropdown").forEach((el) => {
+        el.open = state.akShowAll;
+      });
+    });
   }
 
   // Init
@@ -566,5 +662,7 @@
   startQuiz();
   buildFcTopicPills();
   initFlashcards(false);
+  buildAkTopicPills();
+  renderAnswerKey();
   renderReviewer();
 })();
