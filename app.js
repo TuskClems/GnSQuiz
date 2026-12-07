@@ -236,10 +236,13 @@
     const isLast = state.index === total - 1;
     if (state.mode === "exam") {
       $("finishExamBtn").classList.remove("hidden");
-      $("nextQBtn").textContent = isLast ? "Review →" : "Next →";
+      $("finishExamBtn").textContent = `Finish (${answered}/${total})`;
+      $("nextQBtn").classList.toggle("hidden", isLast);
       $("nextQBtn").disabled = isLast;
+      $("nextQBtn").textContent = "Next →";
     } else {
       $("finishExamBtn").classList.add("hidden");
+      $("nextQBtn").classList.remove("hidden");
       $("nextQBtn").disabled = false;
       $("nextQBtn").textContent = isLast ? "See Results ✓" : "Next →";
     }
@@ -322,11 +325,14 @@
       revList.appendChild(heading);
 
       missedInRun.forEach((q) => {
+        const chosenIdx = state.answers[q.id];
+        const yourAns = chosenIdx !== undefined ? q.displayChoices[chosenIdx] : "Unanswered";
         const item = document.createElement("div");
         item.className = "review-item";
         item.innerHTML = `
           <p class="review-q">${escapeHtml(q.question)}</p>
-          <p class="review-ans">✓ ${escapeHtml(q.displayChoices[q.correctIndex])}</p>
+          <p class="review-yours">✗ Your answer: ${escapeHtml(yourAns)}</p>
+          <p class="review-ans">✓ Correct: ${escapeHtml(q.displayChoices[q.correctIndex])}</p>
           <p class="review-exp">${escapeHtml(q.explanation)}</p>
         `;
         revList.appendChild(item);
@@ -438,14 +444,18 @@
     $("modePractice").addEventListener("click", () => {
       state.mode = "practice";
       $("modePractice").classList.add("active");
+      $("modePractice").setAttribute("aria-selected", "true");
       $("modeExam").classList.remove("active");
+      $("modeExam").setAttribute("aria-selected", "false");
       startQuiz();
     });
 
     $("modeExam").addEventListener("click", () => {
       state.mode = "exam";
       $("modeExam").classList.add("active");
+      $("modeExam").setAttribute("aria-selected", "true");
       $("modePractice").classList.remove("active");
+      $("modePractice").setAttribute("aria-selected", "false");
       startQuiz();
     });
 
@@ -486,7 +496,13 @@
       }
     });
 
-    $("finishExamBtn").addEventListener("click", showSummary);
+    $("finishExamBtn").addEventListener("click", () => {
+      const { answered, total } = computeLiveScore();
+      if (answered < total && !confirm(`You have ${total - answered} unanswered question(s). Finish exam anyway?`)) {
+        return;
+      }
+      showSummary();
+    });
 
     $("retakeBtn").addEventListener("click", startQuiz);
     $("drillMissedBtn").addEventListener("click", () => {
