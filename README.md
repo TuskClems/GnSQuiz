@@ -16,7 +16,7 @@ Once GitHub Pages is enabled (Settings → Pages → Branch: `main` / `/ (root)`
 **https://tuskclems.github.io/GnSQuiz/**
 
 ## Features
-- **150 Exam-Style Questions** (Multiple Choice & True/False) with instant explanations
+- **160 Exam-Style Questions** (Multiple Choice & True/False) with instant explanations
 - **Practice & Exam Modes** with topic score breakdown and **Drill Missed Questions**
 - **55 Tap-to-Flip Flashcards** with mastery tracking
 - **🔑 Answers Tab** with collapsible **"Show Answer & Explanation ▾"** dropdowns, search, and topic filters

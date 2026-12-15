@@ -2075,6 +2075,136 @@ const GNS_DATA = {
       ],
       answer: 0,
       explanation: "Mod 8, Page 30: EO 273 directs all agencies, bureaus, offices, and GOCCs at national, sub-national, and local levels to include GAD concerns in annual plans, medium/long-term plans, performance reports, and public investment plans."
+    },
+    {
+      id: 151,
+      topic: "mod1-legal",
+      type: "mcq",
+      question: "What are the exact UN-CEDAW milestone dates for the Philippines listed in Module 1?",
+      choices: [
+        "Adopted 1979; signed July 15, 1980; ratified August 5, 1981; entered into force September 3, 1981",
+        "Adopted 1985; signed July 15, 1986; ratified August 5, 1987; entered into force September 3, 1988",
+        "Adopted 1995; signed September 8, 2000; ratified March 8, 2004; entered into force September 2009",
+        "Adopted 1948; signed June 12, 1954; ratified August 5, 1965; entered into force September 3, 1974"
+      ],
+      answer: 0,
+      explanation: "Mod 1, Slide 3 lists the UN-CEDAW timeline: 1979 adopted by UN General Assembly; July 15, 1980 Philippines signed; August 5, 1981 ratified; September 3, 1981 entered into force."
+    },
+    {
+      id: 152,
+      topic: "mod4-sexuality",
+      type: "mcq",
+      question: "In the Genderbread Person v4 diagram (Module 4, Pages 13–15), which body parts map to the four components, and which three categories appear under 'Sex Assigned At Birth'?",
+      choices: [
+        "Brain = Identity, Heart = Attraction, Outline = Expression, Pelvis = Anatomical Sex; Sex Assigned At Birth = Female, Intersex, Male",
+        "Heart = Identity, Brain = Expression, Hands = Attraction, Eyes = Anatomical Sex; Sex Assigned At Birth = Feminine, Neutral, Masculine",
+        "Brain = Anatomical Sex, Heart = Identity, Outline = Attraction, Pelvis = Expression; Sex Assigned At Birth = Cisgender, Binary, Queer",
+        "Spine = Identity, Stomach = Attraction, Face = Expression, Feet = Anatomical Sex; Sex Assigned At Birth = Girl, Boy, Adult"
+      ],
+      answer: 0,
+      explanation: "Mod 4, Pages 13–15: The Genderbread Person v4 maps Brain to Gender Identity, Heart to Attraction (sexually & romantically), dashed Outline to Gender Expression, Pelvis symbol to Anatomical Sex, and lists Female, Intersex, and Male under Sex Assigned At Birth."
+    },
+    {
+      id: 153,
+      topic: "mod4-sexuality",
+      type: "mcq",
+      question: "Who is the author of the quote featured in Module 4 (Page 28): 'Sexuality is not a leisure or part-time activity. It is a way of being.'?",
+      choices: [
+        "Alexander Lowen",
+        "Sam Killermann",
+        "George Herbert Mead",
+        "Talcott Parsons"
+      ],
+      answer: 0,
+      explanation: "Mod 4, Page 28 displays the quote 'Sexuality is not a leisure or part-time activity. It is a way of being.' attributed to Alexander Lowen."
+    },
+    {
+      id: 154,
+      topic: "mod5-theories",
+      type: "mcq",
+      question: "Which proponent-to-concept match is ACCURATE based on Module 5 (Theories)?",
+      choices: [
+        "Ludwig Gumplowicz = war & conquest as basis of civilization; Herbert Spencer = Social Institutions; Alfred Radcliffe-Brown = function",
+        "Ludwig Gumplowicz = Dramaturgy; Herbert Spencer = Critical Theory; Alfred Radcliffe-Brown = equilibrium",
+        "Ludwig Gumplowicz = social construction of reality; Herbert Spencer = coined symbolic-interactionism; Alfred Radcliffe-Brown = manifest functions",
+        "Ludwig Gumplowicz = latent dysfunctions; Herbert Spencer = class conflict; Alfred Radcliffe-Brown = gender pay gap"
+      ],
+      answer: 0,
+      explanation: "Mod 5, Pages 13 & 21: Herbert Spencer (Social Institutions) and Alfred Radcliffe-Brown (function) are Structural-Functionalism proponents; Ludwig Gumplowicz (war and conquest as the basis of civilization) is a Conflict Theory proponent."
+    },
+    {
+      id: 155,
+      topic: "mod5-theories",
+      type: "tf",
+      question: "True or False: In Module 5, Conflict Theory is a micro-level theory while Symbolic-Interactionism is a macro-level theory.",
+      choices: ["True", "False"],
+      answer: 1,
+      explanation: "False! Mod 5, Pages 5, 12, and 18 classify Symbolic-Interactionism as a MICRO-level theory, while Structural-Functionalism and Conflict Theory are MACRO-level theories."
+    },
+    {
+      id: 156,
+      topic: "mod8-dev-laws",
+      type: "mcq",
+      question: "Which set accurately matches the UN milestones in Module 8 (Pages 5 & 7)?",
+      choices: [
+        "1948 UDHR Art. 2 = rights without distinction of sex; 1992 UNCED = links environmental sustainability, poverty eradication & gender equality; 1993 UN Human Rights Conf = women's rights are human rights in private & public domains",
+        "1948 UDHR Art. 2 = 17 SDGs; 1992 UNCED = Beijing Platform for Action; 1993 UN Human Rights Conf = Magna Carta of Women",
+        "1948 UDHR Art. 2 = feminization of poverty; 1992 UNCED = 8 MDGs; 1993 UN Human Rights Conf = ICPD Cairo",
+        "1948 UDHR Art. 2 = population policy shift; 1992 UNCED = CEDAW ratification; 1993 UN Human Rights Conf = World Population Plan of Action"
+      ],
+      answer: 0,
+      explanation: "Mod 8, Pages 5 & 7: 1948 UDHR Art. 2 (entitled to rights without distinction of race, colour, sex); 1992 UNCED (links environment, poverty eradication, and gender equality); 1993 UN Human Rights Conference (women's rights are human rights in both private and public domains)."
+    },
+    {
+      id: 157,
+      topic: "mod8-dev-laws",
+      type: "mcq",
+      question: "Which sequence accurately tracks the UN World Population Conferences listed in Module 8 (Pages 9–10)?",
+      choices: [
+        "1954 Rome (pop growth) → 1965 Belgrade (fertility in planning) → 1974 (World Population Plan of Action) → 1984 Mexico City (socio-economic impact) → 1994 Cairo ICPD (sustainable development shift)",
+        "1954 Cairo (sustainable dev) → 1965 Rome (CEDAW) → 1974 Belgrade (MDGs) → 1984 New York (SDGs) → 1994 Mexico City (family planning only)",
+        "1948 Paris → 1963 Belgrade → 1979 Cairo → 1989 Rome → 1995 Beijing",
+        "1954 Mexico City → 1965 Rome → 1974 Cairo → 1984 Belgrade → 1994 Rio"
+      ],
+      answer: 0,
+      explanation: "Mod 8, Pages 9–10 trace: 1954 Rome (consequence/necessity of pop change) → 1965 Belgrade (fertility as policy issue) → 1974 (World Population Plan of Action) → 1984 Mexico City (socio-economic impact) → 1994 Cairo ICPD (balance of population & sustainable development)."
+    },
+    {
+      id: 158,
+      topic: "mod8-dev-laws",
+      type: "mcq",
+      question: "In the Policy Approaches to Women/Gender matrix (Module 8, Pages 11–12), how did approaches progress across eras, and what do PGN and SGN stand for?",
+      choices: [
+        "1940s–60s Pre-WID Welfare → 1970s WID Equity & Anti-Poverty → 1980s–90s WID Efficiency → 1990s GAD Efficiency, Equity & Anti-Poverty; PGN = Practical Gender Needs, SGN = Strategic Gender Needs",
+        "1940s–60s GAD Equity → 1970s Pre-WID Welfare → 1980s–90s GAD Anti-Poverty → 1990s WID Welfare; PGN = Public Gender Norms, SGN = Social Gender Norms",
+        "1940s–60s WID Efficiency → 1970s GAD Welfare → 1980s–90s WID Equity → 1990s Pre-WID; PGN = Political Gender Network, SGN = State Gender Needs",
+        "1940s–60s MDGs → 1970s SDGs → 1980s–90s BPFA → 1990s CEDAW; PGN = Primary Gender Number, SGN = Secondary Gender Number"
+      ],
+      answer: 0,
+      explanation: "Mod 8, Pages 11–12 chart: 1940s–60s Pre-WID Welfare; 1970s WID Equity & Anti-Poverty; 1980s–90s WID Efficiency; 1990s GAD Efficiency, Equity & Anti-Poverty — analyzing PGN (Practical Gender Needs) and SGN (Strategic Gender Needs)."
+    },
+    {
+      id: 159,
+      topic: "mod8-dev-laws",
+      type: "mcq",
+      question: "Which sequence correctly matches the Historical Progress of GAD Mainstreaming across Philippine Administrations in Module 8 (Page 26)?",
+      choices: [
+        "Marcos (1975–86): organizing women & eliminating discriminatory laws → Aquino (1986–92): advocacy & dev planning → Ramos (1992–98): enabling mechanisms & long-term planning/budgeting → Estrada (1998–2000): tooling & institutional mechanisms → Arroyo (2000+): more tools, M&E",
+        "Marcos (1975–86): 5% GAD budget → Aquino (1986–92): monitoring & evaluation → Ramos (1992–98): organizing women → Estrada (1998–2000): advocacy → Arroyo (2000+): eliminating discriminatory laws",
+        "Marcos (1975–86): advocacy → Aquino (1986–92): tooling → Ramos (1992–98): organizing women → Estrada (1998–2000): M&E → Arroyo (2000+): enabling mechanisms",
+        "Marcos (1975–86): M&E → Aquino (1986–92): long-term budgeting → Ramos (1992–98): tooling → Estrada (1998–2000): organizing women → Arroyo (2000+): advocacy"
+      ],
+      answer: 0,
+      explanation: "Mod 8, Page 26 table: Marcos (1975–86) Organizing women & eliminating discriminatory laws; Aquino (1986–92) Advocacy & Development Planning; Ramos (1992–98) Enabling mechanisms & Long-term planning/budgeting; Estrada (1998–2000) Tooling & institutional mechanisms; Arroyo (2000–present) More tools, Monitoring & evaluation."
+    },
+    {
+      id: 160,
+      topic: "mod8-dev-laws",
+      type: "tf",
+      question: "True or False: Under the 17 Sustainable Development Goals (SDGs), Gender Equality is Goal #3, while under the 8 Millennium Development Goals (MDGs), it was Goal #5.",
+      choices: ["True", "False"],
+      answer: 1,
+      explanation: "False! Mod 8, Pages 16 & 24 show it is the reverse: MDG #3 was 'Promote gender equality and empower women', and SDG #5 is 'Gender Equality'."
     }
   ],
 
