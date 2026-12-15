@@ -74,7 +74,21 @@
 
   function getTopicName(topicId) {
     const t = GNS_DATA.topics.find((x) => x.id === topicId);
-    return t ? `${t.deck} • ${t.short}` : topicId;
+    return t ? t.short : topicId;
+  }
+
+  function buildOrderedTopicPills() {
+    const ordered = [];
+    GNS_DATA.topics.forEach((t) => {
+      if (t.id === "ga-basics") {
+        ordered.push({ id: "deck6", label: "M6: All Gender Analysis" });
+      }
+      if (t.id === "other-core") {
+        ordered.push({ id: "deck7", label: "M7: All Other Approaches" });
+      }
+      ordered.push({ id: t.id, label: t.short });
+    });
+    return ordered;
   }
 
   // ==================== QUIZ ENGINE ====================
@@ -82,9 +96,7 @@
     const container = $("topicPills");
     const pills = [
       { id: "all", label: `All (${GNS_DATA.questions.length})` },
-      { id: "deck6", label: "Deck 6: Gender Analysis" },
-      { id: "deck7", label: "Deck 7: Other Approaches" },
-      ...GNS_DATA.topics.map((t) => ({ id: t.id, label: t.short })),
+      ...buildOrderedTopicPills(),
       { id: "missed", label: `Missed (${state.missedIds.length})` },
       { id: "flagged", label: `Saved (${state.flaggedIds.length})` }
     ];
@@ -121,11 +133,11 @@
     const all = GNS_DATA.questions;
     if (state.topic === "all") return all;
     if (state.topic === "deck6") {
-      const ids = new Set(GNS_DATA.topics.filter((t) => t.deck === "Deck 6").map((t) => t.id));
+      const ids = new Set(GNS_DATA.topics.filter((t) => t.deck === "Mod 6").map((t) => t.id));
       return all.filter((q) => ids.has(q.topic));
     }
     if (state.topic === "deck7") {
-      const ids = new Set(GNS_DATA.topics.filter((t) => t.deck === "Deck 7").map((t) => t.id));
+      const ids = new Set(GNS_DATA.topics.filter((t) => t.deck === "Mod 7").map((t) => t.id));
       return all.filter((q) => ids.has(q.topic));
     }
     if (state.topic === "missed") {
@@ -407,9 +419,7 @@
     const container = $("akTopicPills");
     const pills = [
       { id: "all", label: `All (${GNS_DATA.questions.length})` },
-      { id: "deck6", label: "Deck 6" },
-      { id: "deck7", label: "Deck 7" },
-      ...GNS_DATA.topics.map((t) => ({ id: t.id, label: t.short }))
+      ...buildOrderedTopicPills()
     ];
     container.innerHTML = "";
     pills.forEach((p) => {
@@ -430,10 +440,10 @@
     let items = GNS_DATA.questions;
 
     if (state.akTopic === "deck6") {
-      const ids = new Set(GNS_DATA.topics.filter((t) => t.deck === "Deck 6").map((t) => t.id));
+      const ids = new Set(GNS_DATA.topics.filter((t) => t.deck === "Mod 6").map((t) => t.id));
       items = items.filter((q) => ids.has(q.topic));
     } else if (state.akTopic === "deck7") {
-      const ids = new Set(GNS_DATA.topics.filter((t) => t.deck === "Deck 7").map((t) => t.id));
+      const ids = new Set(GNS_DATA.topics.filter((t) => t.deck === "Mod 7").map((t) => t.id));
       items = items.filter((q) => ids.has(q.topic));
     } else if (state.akTopic !== "all") {
       items = items.filter((q) => q.topic === state.akTopic);

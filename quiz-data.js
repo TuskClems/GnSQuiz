@@ -23,12 +23,12 @@ const GNS_DATA = {
     { id: "mod3-sogie", name: "Mod. 3: SOGIE", short: "M3: SOGIE", deck: "Mod 3" },
     { id: "mod4-sexuality", name: "Mod. 4: Human Sexuality", short: "M4: Sexuality", deck: "Mod 4" },
     { id: "mod5-theories", name: "Mod. 5: Gender Theories", short: "M5: Theories", deck: "Mod 5" },
-    { id: "ga-basics", name: "Gender Analysis Basics", short: "GA Basics", deck: "Deck 6" },
-    { id: "ga-levels", name: "Levels, Flow & Situational Analysis", short: "Levels & Flow", deck: "Deck 6" },
-    { id: "ga-questions", name: "Roles, Resources & Power", short: "Roles & Power", deck: "Deck 6" },
-    { id: "ga-tools", name: "Capacities, Process & 24-Hr Profile", short: "24-Hr & Process", deck: "Deck 6" },
-    { id: "other-core", name: "Sensitivity, Mainstreaming, RBA & Social Protection", short: "Sensitivity & RBA", deck: "Deck 7" },
-    { id: "other-gad", name: "Equality, Empowerment & GAD", short: "Equality & GAD", deck: "Deck 7" },
+    { id: "ga-basics", name: "Mod. 6A: Gender Analysis Basics", short: "M6A: GA Basics", deck: "Mod 6" },
+    { id: "ga-levels", name: "Mod. 6B: Levels, Flow & Situational Analysis", short: "M6B: Levels & Flow", deck: "Mod 6" },
+    { id: "ga-questions", name: "Mod. 6C: Roles, Resources & Power", short: "M6C: Roles & Power", deck: "Mod 6" },
+    { id: "ga-tools", name: "Mod. 6D: Capacities, Process & 24-Hr Profile", short: "M6D: 24-Hr & Process", deck: "Mod 6" },
+    { id: "other-core", name: "Mod. 7A: Sensitivity, Mainstreaming, RBA & Social Protection", short: "M7A: Sensitivity & RBA", deck: "Mod 7" },
+    { id: "other-gad", name: "Mod. 7B: Equality, Empowerment & GAD", short: "M7B: Equality & GAD", deck: "Mod 7" },
     { id: "mod8-dev-laws", name: "Mod. 8: Development, MDGs/SDGs & PH Laws", short: "M8: Dev & Laws", deck: "Mod 8" }
   ],
 
@@ -2550,7 +2550,7 @@ const GNS_DATA = {
     },
     {
       topic: "ga-basics",
-      title: "1. Gender Analysis: Definition & Purpose (Deck 6)",
+      title: "Mod. 6A: Gender Analysis — Definition & Purpose",
       bullets: [
         "<strong>Equation:</strong> Data &amp; Information + Analysis + Gender Perspective = Gender Analysis.",
         "<strong>Analysis:</strong> Examination and interpretation of data; tool for documenting and understanding.",
@@ -2561,7 +2561,7 @@ const GNS_DATA = {
     },
     {
       topic: "ga-levels",
-      title: "2. Levels, Planning Flow & Situational Analysis (Deck 6)",
+      title: "Mod. 6B: Levels, Planning Flow & Situational Analysis",
       bullets: [
         "<strong>Household &amp; Community Level:</strong> Gender gaps, Gender Analysis Matrix (GAM), 24-Hour Activity Profile.",
         "<strong>Project or Program Level:</strong> Harmonized GAD Guidelines (HGDG).",
@@ -2573,7 +2573,7 @@ const GNS_DATA = {
     },
     {
       topic: "ga-questions",
-      title: "3. Guiding Questions: Roles, Resources & Power (Deck 6)",
+      title: "Mod. 6C: Guiding Questions — Roles, Resources & Power",
       bullets: [
         "<strong>4 Guiding Domains:</strong> Roles &amp; Responsibilities • Participation &amp; Power • Resources • Capacities &amp; Vulnerabilities.",
         "<strong>Core Questions (Absolute Minimum):</strong> Differences in situations/needs? Why? Who does what/where/when? Who owns &amp; controls resources? Who makes decisions? What can be changed &amp; how?",
@@ -2584,7 +2584,7 @@ const GNS_DATA = {
     },
     {
       topic: "ga-tools",
-      title: "4. Capacities, Process & 24-Hour Activity Profile (Deck 6)",
+      title: "Mod. 6D: Capacities, Process & 24-Hour Activity Profile",
       bullets: [
         "<strong>Capacities:</strong> Knowledge, skills, strengths, obstacles to using them, under-utilisation.",
         "<strong>Vulnerabilities &amp; Coping Mechanisms:</strong> (1) Dietary changes (cheaper/less preferred food), (2) Food-seeking (wild foods), (3) Reducing household members (sending members away), (4) Rationing (limiting/reducing/skipping meals).",
@@ -2595,7 +2595,7 @@ const GNS_DATA = {
     },
     {
       topic: "other-core",
-      title: "5. Sensitivity, Mainstreaming, RBA & Social Protection (Deck 7)",
+      title: "Mod. 7A: Sensitivity, Mainstreaming, RBA & Social Protection",
       bullets: [
         "<strong>Gender Sensitivity (UNIFEM, 2007):</strong> Skills, knowledge, and attitudes to acknowledge &amp; make gender differences/inequalities visible. Spectrum: <em>gender negative → gender transformative</em>. Mental framework questioning assumptions; does <em>not</em> necessarily imply long-term transformation of unequal gender relations.",
         "<strong>Gender Mainstreaming:</strong> Strategy integrating women's &amp; men's concerns/experiences into design, implementation, monitoring, and evaluation across all political, economic, and societal spheres; assesses implications of any planned action (legislation, policies, programs) at all levels.",
@@ -2605,7 +2605,7 @@ const GNS_DATA = {
     },
     {
       topic: "other-gad",
-      title: "6. Gender Equality, Women Empowerment & GAD (Deck 7)",
+      title: "Mod. 7B: Gender Equality, Women Empowerment & GAD",
       bullets: [
         "<strong>Gender Equality:</strong> Equal conditions to realize full human potential and contribute to/benefit from development; State recognizes all human beings are free and equal in dignity and rewards.",
         "<strong>Substantive Equality (Magna Carta of Women):</strong> Full &amp; equal enjoyment of rights and freedom encompassing <em>de jure</em> (in law), <em>de facto</em> (in practice), and <em>equality in outcomes</em>.",
@@ -3090,7 +3090,7 @@ const GNS_DATA = {
       term: "Gender Analysis",
       def: "Data & Information + Analysis + Gender Perspective = Gender Analysis. A tool for achieving gender equality conducted at the start of planning to uncover gaps between women, men, girls, and boys.",
       category: "tools",
-      module: "Deck 6"
+      module: "Mod 6"
     },
     {
       term: "GFPS, GPB, GRC, GRCP & GRRP (CMO 01)",
@@ -3102,49 +3102,49 @@ const GNS_DATA = {
       term: "GAM (Gender Analysis Matrix)",
       def: "Household and community level gender analysis tool used alongside gender gaps and the 24-hour activity profile.",
       category: "tools",
-      module: "Deck 6"
+      module: "Mod 6"
     },
     {
       term: "HGDG (Harmonized GAD Guidelines)",
       def: "Project/program level gender analysis tool; also used under MC 2020-05 to attribute major program budgets to GAD (programs scoring below 4.0 are ineligible).",
       category: "tools",
-      module: "Deck 6 & 8"
+      module: "Mod 6 & 8"
     },
     {
       term: "GMEF & GeRL Ka Ba Self Assessment",
       def: "Organization/institution level gender analysis tools: PCW's Gender Mainstreaming Evaluation Framework (GMEF) and Gender-responsive LGUs (GeRL Ka Ba) Self Assessment.",
       category: "tools",
-      module: "Deck 6"
+      module: "Mod 6"
     },
     {
       term: "24-Hour Activity Profile",
       def: "Household/community tool tracking daily time use across 4 categories: Productive, Reproductive, Community work, and Leisure (workshop columns: Activities, Time, Time Spent, Gender Roles).",
       category: "tools",
-      module: "Deck 6"
+      module: "Mod 6"
     },
     {
       term: "Productive vs. Reproductive Roles",
       def: "Productive = goods/services for consumption/trade usually with cash value (wage work, cash crops, construction, fishing). Reproductive = household/family care, values & traditions — crucial to survival yet often devalued.",
       category: "tools",
-      module: "Deck 6"
+      module: "Mod 6"
     },
     {
       term: "Access vs. Control",
       def: "Access = ability to USE a resource. Control = ability to MAKE DECISIONS about who uses and benefits from the resource.",
       category: "tools",
-      module: "Deck 6"
+      module: "Mod 6"
     },
     {
       term: "4 Guiding Domains & Situational Analysis",
       def: "4 Domains: Roles & Responsibilities, Participation & Power, Resources, Capacities & Vulnerabilities. 4 Situational Steps: (1) Differential situation → (2) Roles → (3) Access to resources → (4) Impact.",
       category: "tools",
-      module: "Deck 6"
+      module: "Mod 6"
     },
     {
       term: "4 Hunger Coping Mechanisms",
       def: "(1) Dietary changes (less preferred/cheaper food), (2) Food-seeking (collecting wild foods), (3) Reducing household members (sending members away), and (4) Rationing (limiting/skipping meals).",
       category: "tools",
-      module: "Deck 6"
+      module: "Mod 6"
     },
     {
       term: "Gender Issue vs. Gender Concern",
@@ -3162,43 +3162,43 @@ const GNS_DATA = {
       term: "Gender Sensitivity (UNIFEM, 2007)",
       def: "Skills, knowledge, and attitudes to acknowledge and make gender differences/inequalities visible (spectrum: gender negative → gender transformative). Mental framework questioning assumptions; does not necessarily transform unequal relations long-term.",
       category: "tools",
-      module: "Deck 7"
+      module: "Mod 7"
     },
     {
       term: "Gender Mainstreaming",
       def: "Strategy integrating women's and men's concerns/experiences into design, implementation, monitoring, and evaluation across all spheres; assesses implications of any planned action at all levels.",
       category: "tools",
-      module: "Deck 7"
+      module: "Mod 7"
     },
     {
       term: "Rights-Based Approach (RBA)",
       def: "Recognizes every human being both as a person and as a rights-holder, securing freedom, well-being, and dignity within human rights standards, duties, and obligations.",
       category: "tools",
-      module: "Deck 7"
+      module: "Mod 7"
     },
     {
       term: "Social Protection (4 Components)",
       def: "Policies/programs reducing poverty & vulnerability and enhancing women's status/rights via 4 components: (1) Labor market programs, (2) Social insurance, (3) Social welfare, (4) Social safety nets.",
       category: "tools",
-      module: "Deck 7"
+      module: "Mod 7"
     },
     {
       term: "Gender Equality & Substantive Equality",
       def: "Gender Equality = equal conditions to realize full human potential; all humans free & equal in dignity and rewards. Substantive Equality (MCW) = de jure (law) + de facto (practice) + equality in outcomes.",
       category: "tools",
-      module: "Deck 7"
+      module: "Mod 7"
     },
     {
       term: "Women Empowerment",
       def: "Provision of opportunities, services, and rights for equal ownership, management, and control of resources; women mobilize to overcome discrimination and act as active AGENTS of development, not passive beneficiaries.",
       category: "tools",
-      module: "Deck 7"
+      module: "Mod 7"
     },
     {
       term: "Gender and Development (GAD) — Aims",
       def: "Participatory, empowering, equitable, sustainable, violence-free, rights-respecting development. 5 Aims: equality as core value, transform structures, question ascribed gender roles, women as active agents, political organizing for legal rights.",
       category: "tools",
-      module: "Deck 7"
+      module: "Mod 7"
     }
   ]
 };
