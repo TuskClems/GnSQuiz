@@ -240,6 +240,41 @@ button {
   border-color: var(--primary);
 }
 
+@media (hover: hover) and (pointer: fine) {
+  .topic-pill:hover {
+    border-color: var(--border);
+    color: var(--text);
+  }
+
+  .topic-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border) transparent;
+    padding-bottom: 6px;
+  }
+
+  .topic-scroll::-webkit-scrollbar {
+    display: block;
+    height: 6px;
+  }
+
+  .topic-scroll::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .topic-scroll::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 999px;
+  }
+}
+
+@media (min-width: 768px) {
+  .topic-scroll {
+    flex-wrap: wrap;
+    overflow-x: visible;
+    padding-bottom: 2px;
+  }
+}
+
 /* Progress */
 .progress-wrap {
   margin-bottom: 12px;

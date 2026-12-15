@@ -652,6 +652,20 @@
         el.open = state.akShowAll;
       });
     });
+
+    // Enable vertical mouse-wheel scrolling for horizontal topic bars on narrow desktop windows
+    document.querySelectorAll(".topic-scroll").forEach((el) => {
+      el.addEventListener(
+        "wheel",
+        (e) => {
+          if (el.scrollWidth > el.clientWidth && Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+            e.preventDefault();
+            el.scrollLeft += e.deltaY;
+          }
+        },
+        { passive: false }
+      );
+    });
   }
 
   // Init
