@@ -1,23 +1,35 @@
 // Gender and Society (GnS) — Complete Quiz Bank, Flashcards & Study Reviewer
-// Sources: 6-Approaches-GenderAnalysis.pptx & 7-Approaches-Others.pptx
+// Sources: All 8 GnS Modules (1-Legal-basis through 8-Issues-Gender-is-a-Development-Issue)
 
 const GNS_DATA = {
   meta: {
     title: "Gender & Society (GnS) Reviewer",
-    subtitle: "Gender Analysis & Other Gender-Related Approaches",
+    subtitle: "Complete 8-Module Gender & Society Exam Reviewer",
     sources: [
+      "1-Legal-basis.pptx",
+      "2-GAD-Basic-concepts.pdf",
+      "3-SOGIE.pdf",
+      "4-Sexuality.pdf",
+      "5a-Theories.pdf",
       "6-Approaches-GenderAnalysis.pptx",
-      "7-Approaches-Others.pptx"
+      "7-Approaches-Others.pptx",
+      "8-Issues-Gender-is-a-Development-Issue.pdf"
     ]
   },
 
   topics: [
+    { id: "mod1-legal", name: "Mod. 1: Legal Basis & Paradigms", short: "M1: Legal Basis", deck: "Mod 1" },
+    { id: "mod2-concepts", name: "Mod. 2: Basic Gender Concepts", short: "M2: Basic Concepts", deck: "Mod 2" },
+    { id: "mod3-sogie", name: "Mod. 3: SOGIE", short: "M3: SOGIE", deck: "Mod 3" },
+    { id: "mod4-sexuality", name: "Mod. 4: Human Sexuality", short: "M4: Sexuality", deck: "Mod 4" },
+    { id: "mod5-theories", name: "Mod. 5: Gender Theories", short: "M5: Theories", deck: "Mod 5" },
     { id: "ga-basics", name: "Gender Analysis Basics", short: "GA Basics", deck: "Deck 6" },
     { id: "ga-levels", name: "Levels, Flow & Situational Analysis", short: "Levels & Flow", deck: "Deck 6" },
     { id: "ga-questions", name: "Roles, Resources & Power", short: "Roles & Power", deck: "Deck 6" },
     { id: "ga-tools", name: "Capacities, Process & 24-Hr Profile", short: "24-Hr & Process", deck: "Deck 6" },
     { id: "other-core", name: "Sensitivity, Mainstreaming, RBA & Social Protection", short: "Sensitivity & RBA", deck: "Deck 7" },
-    { id: "other-gad", name: "Equality, Empowerment & GAD", short: "Equality & GAD", deck: "Deck 7" }
+    { id: "other-gad", name: "Equality, Empowerment & GAD", short: "Equality & GAD", deck: "Deck 7" },
+    { id: "mod8-dev-laws", name: "Mod. 8: Development, MDGs/SDGs & PH Laws", short: "M8: Dev & Laws", deck: "Mod 8" }
   ],
 
   questions: [
@@ -981,6 +993,1088 @@ const GNS_DATA = {
       ],
       answer: 0,
       explanation: "Deck 7, Slide 8 explains that Substantive Equality encompasses de jure equality (in law), de facto equality (in actual practice/reality), and equality in outcomes."
+    },
+
+    // ================= MODULE 1: LEGAL BASIS & PARADIGMS (Q71–Q84) =================
+    {
+      id: 71,
+      topic: "mod1-legal",
+      type: "mcq",
+      question: "Which CHED issuance establishes the Policies and Guidelines on Gender and Development in the Commission on Higher Education and Higher Education Institutions (HEIs)?",
+      choices: [
+        "CMO No. 01, Series of 2015",
+        "Executive Order No. 348, Series of 1989",
+        "Presidential Decree No. 633",
+        "Memorandum Circular 2020-05"
+      ],
+      answer: 0,
+      explanation: "Mod 1, Slide 2: CMO No. 01, Series of 2015 establishes the Policies and Guidelines on Gender and Development in CHED and Higher Education Institutions (HEIs)."
+    },
+    {
+      id: 72,
+      topic: "mod1-legal",
+      type: "mcq",
+      question: "Which international treaty is known as the 'International Bill of Rights for Women' and consists of a preamble and 30 articles?",
+      choices: [
+        "Beijing Platform for Action (BPFA)",
+        "UN-CEDAW (Convention on the Elimination of All Forms of Discrimination Against Women)",
+        "Universal Declaration of Human Rights (UDHR)",
+        "Millennium Development Goals (MDGs)"
+      ],
+      answer: 1,
+      explanation: "Mod 1, Slide 3: UN-CEDAW (adopted 1979; Philippines signed July 15, 1980, ratified August 5, 1981) is the International Bill of Rights for Women with a preamble and 30 articles."
+    },
+    {
+      id: 73,
+      topic: "mod1-legal",
+      type: "mcq",
+      question: "According to UN-CEDAW Part 1, Article 1, 'discrimination against women' includes any distinction, exclusion, or restriction made on the basis of sex that impairs women's human rights:",
+      choices: [
+        "Only if the woman is unmarried",
+        "Irrespective of their marital status, on a basis of equality of men and women",
+        "Only within the political and military spheres",
+        "Only when committed by private corporations"
+      ],
+      answer: 1,
+      explanation: "Mod 1, Slide 4: CEDAW Article 1 explicitly applies 'irrespective of their marital status, on a basis of equality of men and women' in political, economic, social, cultural, civil, or any other field."
+    },
+    {
+      id: 74,
+      topic: "mod1-legal",
+      type: "mcq",
+      question: "The Beijing Platform for Action (BPFA) of September 1995 resulted from which major international conference?",
+      choices: [
+        "Fourth UN World Conference on Women",
+        "UN Conference on Environment and Development in Rio",
+        "International Conference on Population and Development in Cairo",
+        "World Summit on Social Development"
+      ],
+      answer: 0,
+      explanation: "Mod 1, Slide 7: The Beijing Platform for Action (BPFA, September 1995) resulted from the Fourth UN World Conference on Women."
+    },
+    {
+      id: 75,
+      topic: "mod1-legal",
+      type: "mcq",
+      question: "Which provision of the 1987 Philippine Constitution states that 'The State recognizes the role of women in nation-building, and shall ensure the fundamental equality before the law of women and men'?",
+      choices: [
+        "Article XIV, Section 4",
+        "Article II, Section 14",
+        "Article III, Section 1",
+        "Article XIII, Section 11"
+      ],
+      answer: 1,
+      explanation: "Mod 1, Slide 9: 1987 Philippine Constitution, Article II, Section 14 recognizes women's role in nation-building and ensures fundamental equality before the law."
+    },
+    {
+      id: 76,
+      topic: "mod1-legal",
+      type: "mcq",
+      question: "Under which constitutional provision is CHED mandated to institutionalize GAD mainstreaming in higher education based on the State's power to 'exercise reasonable supervision and regulation of all educational institutions'?",
+      choices: [
+        "1987 Constitution, Article II, Section 14",
+        "1987 Constitution, Article XIV, Section 4",
+        "Presidential Decree No. 633",
+        "Executive Order No. 273"
+      ],
+      answer: 1,
+      explanation: "Mod 1, Slide 13 cites the 1987 Philippine Constitution, Article XIV, Section 4 as the constitutional basis for CHED's supervision and regulation of all educational institutions."
+    },
+    {
+      id: 77,
+      topic: "mod1-legal",
+      type: "mcq",
+      question: "Which agency was identified by the March 2010 implementing guidelines of RA 9710 (Magna Carta of Women) to develop gender-sensitive curricula, gender-fair instructional materials, and scholarship programs for marginalized women and girls?",
+      choices: [
+        "Department of Labor and Employment (DOLE)",
+        "Commission on Higher Education (CHED)",
+        "Department of Health (DOH)",
+        "National Economic and Development Authority (NEDA)"
+      ],
+      answer: 1,
+      explanation: "Mod 1, Slide 12: The March 2010 implementing guidelines of RA 9710 (enacted September 2009) mandated CHED to carry out these higher-education GAD functions."
+    },
+    {
+      id: 78,
+      topic: "mod1-legal",
+      type: "mcq",
+      question: "In CMO No. 01, Series of 2015, which mechanism is an interacting and interdependent group of people in all government instrumentalities tasked to catalyze, coordinate, and monitor GAD plans and programs?",
+      choices: [
+        "GAD Resource Center",
+        "GAD Focal Point System (GFPS)",
+        "Gender-Responsive Research Program (GRRP)",
+        "Gender Analysis Matrix (GAM)"
+      ],
+      answer: 1,
+      explanation: "Mod 1, Slide 14 defines the GAD Focal Point System (GFPS) as the group tasked to catalyze and accelerate gender mainstreaming and monitor GAD plans and PAPs."
+    },
+    {
+      id: 79,
+      topic: "mod1-legal",
+      type: "mcq",
+      question: "What minimum percentage of an agency's total budget allocation must be utilized for its annual GAD Plan and Budget (GPB)?",
+      choices: [
+        "At least 1%",
+        "At least 5%",
+        "At least 10%",
+        "At least 20%"
+      ],
+      answer: 1,
+      explanation: "Mod 1, Slide 15 & Mod 8, Slide 35: All government instrumentalities must utilize at least 5% of their total budget allocation for GAD Plans and Budgets."
+    },
+    {
+      id: 80,
+      topic: "mod1-legal",
+      type: "mcq",
+      question: "What was the Philippine Commission on Women (PCW) originally called when it first established GAD Resource Centers in select state universities and colleges?",
+      choices: [
+        "National Commission on the Role of Filipino Women (NCRFW)",
+        "National Women's Development Board (NWDB)",
+        "Philippine Council for Gender Equality (PCGE)",
+        "Bureau of Women and Minors (BWM)"
+      ],
+      answer: 0,
+      explanation: "Mod 1, Slide 16: GAD Resource Centers were employed earlier by the PCW when it was still called the National Commission on the Role of Filipino Women (NCRFW)."
+    },
+    {
+      id: 81,
+      topic: "mod1-legal",
+      type: "mcq",
+      question: "Under CMO No. 01, what is the difference between Gender-Responsive Curricular Programs (GRCP) and Gender-Responsive Research Programs (GRRP)?",
+      choices: [
+        "GRCP prevents gender discrimination in instruction, research, extension, and marketing; GRRP is collaborative HEI research empowering communities toward gender-responsive development",
+        "GRCP applies only to elementary schools; GRRP applies only to private corporations",
+        "GRCP manages the 5% budget; GRRP handles student scholarships",
+        "GRCP is international law; GRRP is a UN treaty"
+      ],
+      answer: 0,
+      explanation: "Mod 1, Slides 17–18 define GRCP (curriculum preventing discrimination in instruction, research, extension, and marketing) and GRRP (collaborative HEI research empowering communities)."
+    },
+    {
+      id: 82,
+      topic: "mod1-legal",
+      type: "mcq",
+      question: "In the Paradigm Shift of Philippine Development Frameworks, which 1970s–1980s framework assumed development automatically benefits everyone, focused on welfare/health/education, and saw the creation of NCRFW via PD 633 (1975)?",
+      choices: [
+        "Women in Development (WID)",
+        "Women and Development (WAD)",
+        "Gender and Development (GAD)",
+        "Rights-Based Approach (RBA)"
+      ],
+      answer: 0,
+      explanation: "Mod 1, Slide 19: Women in Development (WID, 1970s–1980s) focused on integration & welfare without changing underlying social structures, marked by PD 633 (1975) creating NCRFW."
+    },
+    {
+      id: 83,
+      topic: "mod1-legal",
+      type: "mcq",
+      question: "Why did the Women and Development (WAD) framework of the late 1980s (marked by EO 348 / PDPW 1989–1992) prove insufficient, leading to the shift to GAD?",
+      choices: [
+        "It prohibited women from earning income or accessing credit",
+        "It often resulted in a 'double burden' for women and could not fix systemic inequality by focusing on women in isolation",
+        "It completely dismantled the 1987 Constitution",
+        "It focused solely on men's roles in the household"
+      ],
+      answer: 1,
+      explanation: "Mod 1, Slides 20 & 23: WAD advanced women's economic participation (EO 348, PDPW 1989–1992) but often created a 'double burden' (productive work + full unpaid domestic labor) without addressing unequal power dynamics."
+    },
+    {
+      id: 84,
+      topic: "mod1-legal",
+      type: "tf",
+      question: "True or False: Republic Act No. 7192 (1992) served as the legislative bridge to the Gender and Development (GAD) paradigm in the Philippines, followed by EO 273 (PPGD 1995–2025) and RA 9710 (2009).",
+      choices: ["True", "False"],
+      answer: 0,
+      explanation: "True! Mod 1, Slides 21 & 23 explain that RA 7192 (1992) served as the legislative bridge to GAD, cemented by EO 273 (1995) and RA 9710 (2009)."
+    },
+
+    // ================= MODULE 2: BASIC GENDER CONCEPTS (Q85–Q96) =================
+    {
+      id: 85,
+      topic: "mod2-concepts",
+      type: "mcq",
+      question: "In Module 2 (Basic Gender Concepts), how are Sex and Gender distinguished?",
+      choices: [
+        "Sex refers to biological attributes (XY/XX chromosomes, hormones, organs; maleness/femaleness), while Gender refers to socially learned behavior and expectations (masculinity/femininity)",
+        "Sex refers to clothing preferences, while Gender refers to chromosomes and hormones",
+        "Sex is socially learned, while Gender is biologically fixed at birth",
+        "Sex and Gender are identical terms with no distinction"
+      ],
+      answer: 0,
+      explanation: "Mod 2, Pages 7–10: Sex covers biological attributes (XY/XX, androgen/estrogen, organs; maleness/femaleness), whereas Gender refers to expectations associated with the two sexes and socially learned behavior (masculinity/femininity)."
+    },
+    {
+      id: 86,
+      topic: "mod2-concepts",
+      type: "mcq",
+      question: "Which set of traits is traditionally associated with the female gender role (femininity) vs. the male gender role (masculinity) in the module?",
+      choices: [
+        "Female: submissiveness, modesty, nurturance; Male: aggressiveness, arrogance, strength",
+        "Female: aggressiveness, strength, authority; Male: modesty, submissiveness, patience",
+        "Female: logic, dominance, ambition; Male: caregiving, fragility, silence",
+        "Both roles are traditionally assigned identical traits"
+      ],
+      answer: 0,
+      explanation: "Mod 2, Pages 11–12 list female gender traits as submissiveness, modesty, and nurturance, and male gender traits as aggressiveness, arrogance, and strength."
+    },
+    {
+      id: 87,
+      topic: "mod2-concepts",
+      type: "mcq",
+      question: "What is 'Gender Role Socialization'?",
+      choices: [
+        "The biological process of chromosome pairing before birth",
+        "The process of learning and internalizing culturally approved ways of thinking, feeling, and behaving according to one's sex-gender",
+        "A government policy requiring equal representation in Congress",
+        "The legal registration of marriage certificates"
+      ],
+      answer: 1,
+      explanation: "Mod 2, Page 13 defines Gender Role Socialization as learning and internalizing culturally approved ways of thinking, feeling, and behaving according to one's sex-gender."
+    },
+    {
+      id: 88,
+      topic: "mod2-concepts",
+      type: "mcq",
+      question: "Which FIVE social institutions are listed in Module 2 as shaping Gender Socialization?",
+      choices: [
+        "Family, School, Church, Media, and State",
+        "Banks, Hospitals, Factories, Courts, and Unions",
+        "Sports, Tourism, Agriculture, Mining, and Trade",
+        "Police, Military, Barangay, Senate, and NGOs"
+      ],
+      answer: 0,
+      explanation: "Mod 2, Page 14 lists the 5 agents shaping gender socialization: Family, School, Church, Media, and State."
+    },
+    {
+      id: 89,
+      topic: "mod2-concepts",
+      type: "mcq",
+      question: "Which of the following is NOT one of the 'Three Aspects of Gender Roles' listed in Module 2?",
+      choices: [
+        "Positions within social structure/hierarchy indicating where women and men belong",
+        "Behaviors prescribed for women and men",
+        "Proper relationship between roles",
+        "Genetic determination of personality traits"
+      ],
+      answer: 3,
+      explanation: "Mod 2, Page 15 lists the 3 aspects: (1) positions in social structure/hierarchy, (2) prescribed behaviors, and (3) proper relationship between roles."
+    },
+    {
+      id: 90,
+      topic: "mod2-concepts",
+      type: "tf",
+      question: "True or False: While childbearing falls biologically on females, childrearing and housekeeping need not be exclusively female roles.",
+      choices: ["True", "False"],
+      answer: 0,
+      explanation: "True! Mod 2, Page 16 states: 'Childbearing will always fall on the female line; however childrearing & housekeeping need not.'"
+    },
+    {
+      id: 91,
+      topic: "mod2-concepts",
+      type: "mcq",
+      question: "According to Module 2, what do traditional gender roles deny to women and to men respectively?",
+      choices: [
+        "Deny women access to the public world (work, achievement, independence, power); deny men access to being nurturant, emotive, and domestic-life oriented",
+        "Deny women access to childbearing; deny men access to paid employment",
+        "Deny women access to family life; deny men access to politics",
+        "They limit only women and have no limiting effect on men"
+      ],
+      answer: 0,
+      explanation: "Mod 2, Pages 17–19 explain that traditional roles deny women work/achievement/independence/power and deny men nurturant/emotive/domestic life, limiting the potential of all human beings."
+    },
+    {
+      id: 92,
+      topic: "mod2-concepts",
+      type: "tf",
+      question: "True or False: Behavioral scientists agree that gender roles are inborn biological instincts and therefore cannot change over time.",
+      choices: ["True", "False"],
+      answer: 1,
+      explanation: "False! Mod 2, Page 21 states: 'GENDER ROLES ARE NOT INBORN, THEY ARE LEARNED. THUS, THEY DO CHANGE!'"
+    },
+    {
+      id: 93,
+      topic: "mod2-concepts",
+      type: "mcq",
+      question: "Once gender roles are internalized, what are the THREE ways pervasive mechanisms of social control act upon them?",
+      choices: [
+        "Reinforced, Maintained, and Sanctioned",
+        "Ignored, Deleted, and Replaced",
+        "Taxed, Audited, and Subsidized",
+        "Legislated, Litigated, and Repealed"
+      ],
+      answer: 0,
+      explanation: "Mod 2, Page 22 states that once internalized, gender roles are further REINFORCED, MAINTAINED, and SANCTIONED by pervasive mechanisms of social control."
+    },
+    {
+      id: 94,
+      topic: "mod2-concepts",
+      type: "mcq",
+      question: "In the 'Public and Private Divide' (Page 23), what happens when women do paid work vs. when men enter traditionally female fields?",
+      choices: [
+        "Women's paid work is often an extension of ascribed domestic functions and less valued; men's sexual orientation is often questioned when entering women's fields",
+        "Women's domestic work is paid more than corporate jobs; men in women's fields receive automatic promotions",
+        "Both women and men are encouraged equally to cross traditional divides",
+        "Men are assigned exclusively to home and family concerns"
+      ],
+      answer: 0,
+      explanation: "Mod 2, Page 23 contrasts the private sphere (women: home/family, paid work as extension of domestic functions, less valued) with the public sphere (men: paid work/politics, sexual orientation questioned in women's fields)."
+    },
+    {
+      id: 95,
+      topic: "mod2-concepts",
+      type: "mcq",
+      question: "Which list contains ALL SIX Manifestations of Gender Bias presented in Module 2?",
+      choices: [
+        "Marginalization, Subordination, Multiple burden, Gender stereotyping, Violence against women/person, and Effects on Personhood",
+        "Taxation, Inflation, Unemployment, Migration, Poverty, and Debt",
+        "Production, Reproduction, Community Work, Leisure, Access, and Control",
+        "Attraction, Behavior, Identity, Expression, Sensuality, and Intimacy"
+      ],
+      answer: 0,
+      explanation: "Mod 2, Page 24 lists the 6 Manifestations of Gender Bias: Marginalization, Subordination, Multiple burden, Gender stereotyping, Violence against women/person, and Effects on Personhood."
+    },
+    {
+      id: 96,
+      topic: "mod2-concepts",
+      type: "mcq",
+      question: "Which hormone pair is associated with Male vs. Female biological sex in Module 2?",
+      choices: [
+        "Male: Androgen (testosterone); Female: Estrogen (progesterone)",
+        "Male: Estrogen (progesterone); Female: Androgen (testosterone)",
+        "Male: Insulin; Female: Melatonin",
+        "Male: Cortisol; Female: Adrenaline"
+      ],
+      answer: 0,
+      explanation: "Mod 2, Page 7 pairs Male with XY chromosomes, Androgen (testosterone), and Penis/Testes; Female with XX chromosomes, Estrogen (progesterone), and Vagina/Ovary."
+    },
+
+    // ================= MODULE 3: SOGIE (Q97–Q106) =================
+    {
+      id: 97,
+      topic: "mod3-sogie",
+      type: "mcq",
+      question: "How is 'Sexual Orientation' defined in the SOGIE module (based on the YAFS5 Field Manual)?",
+      choices: [
+        "One's internal sense of being a man, woman, neither, or both",
+        "The person's physical, romantic, emotional, aesthetic, and/or other form of attraction to others",
+        "The biological chromosomes assigned at birth",
+        "The clothes and hairstyles a person chooses to wear"
+      ],
+      answer: 1,
+      explanation: "Mod 3, Page 2 defines Sexual Orientation as 'the person's physical, romantic, emotional, aesthetic, and/or other form of attraction to others.'"
+    },
+    {
+      id: 98,
+      topic: "mod3-sogie",
+      type: "mcq",
+      question: "What are the THREE Major Dimensions of Sexual Orientation?",
+      choices: [
+        "Sexual attraction, Sexual behavior, and Self-identification",
+        "Chromosomes, Hormones, and Reproductive organs",
+        "Productive, Reproductive, and Community roles",
+        "Gender identity, Gender expression, and Biological sex"
+      ],
+      answer: 0,
+      explanation: "Mod 3, Page 3 lists the 3 major dimensions of sexual orientation: Sexual attraction, Sexual behavior, and Self-identification."
+    },
+    {
+      id: 99,
+      topic: "mod3-sogie",
+      type: "mcq",
+      question: "Which sexual orientation term describes someone who experiences little or no sexual desire, though they may still desire nonsexual romantic connection?",
+      choices: [
+        "Bisexual",
+        "Asexual",
+        "Pansexual",
+        "Cisgender"
+      ],
+      answer: 1,
+      explanation: "Mod 3, Pages 7–8 define Asexual as someone who experiences little or no sexual desire, but may also desire nonsexual romantic connection."
+    },
+    {
+      id: 100,
+      topic: "mod3-sogie",
+      type: "mcq",
+      question: "How does 'Pansexual' differ from 'Bisexual' in Module 3?",
+      choices: [
+        "Bisexual refers to attraction to both men and women; Pansexual refers to being open to attraction to members of all sexual orientations and/or gender identities",
+        "Bisexual refers to attraction to no one; Pansexual refers to attraction to one gender only",
+        "Bisexual is a gender identity; Pansexual is a biological sex",
+        "There is no difference between the two definitions"
+      ],
+      answer: 0,
+      explanation: "Mod 3, Pages 6 & 9: Bisexual = attracted to both men and women; Pansexual = open with attraction to members of all sexual orientations and/or gender identities."
+    },
+    {
+      id: 101,
+      topic: "mod3-sogie",
+      type: "mcq",
+      question: "What does 'Gender Identity' refer to?",
+      choices: [
+        "One's internal sense of being a man, woman, neither of these, both, or other genders, which may differ from sex assigned at birth",
+        "Only the external clothing and grooming style expected by society",
+        "A person's romantic attraction to another individual",
+        "The legal sex printed on a passport only"
+      ],
+      answer: 0,
+      explanation: "Mod 3, Page 10 defines Gender Identity as 'one's internal sense of being a man, woman, neither of these, both or other genders' and notes it may differ from sex assigned at birth."
+    },
+    {
+      id: 102,
+      topic: "mod3-sogie",
+      type: "mcq",
+      question: "In Module 3, what is a 'Transwoman' (transgender woman) vs. a 'Transman' (transgender man)?",
+      choices: [
+        "Transwoman = assigned male at birth (AMAB); Transman = assigned female at birth (AFAB)",
+        "Transwoman = assigned female at birth (AFAB); Transman = assigned male at birth (AMAB)",
+        "Both terms refer exclusively to cisgender individuals",
+        "Transwoman refers only to sexual orientation, not gender identity"
+      ],
+      answer: 0,
+      explanation: "Mod 3, Page 11: Trans female / transwoman = assigned male at birth; Trans male / transman = assigned female at birth."
+    },
+    {
+      id: 103,
+      topic: "mod3-sogie",
+      type: "mcq",
+      question: "What does the term 'Cisgender / Cis' mean?",
+      choices: [
+        "Non-trans; someone who exclusively identifies as their sex assigned at birth",
+        "Someone whose gender identity varies over time",
+        "Someone attracted to all gender identities",
+        "Someone whose gender expression rejects all societal norms"
+      ],
+      answer: 0,
+      explanation: "Mod 3, Page 12 defines Cisgender/Cis as 'non-trans; someone who exclusively identifies as their sex assigned at birth.'"
+    },
+    {
+      id: 104,
+      topic: "mod3-sogie",
+      type: "mcq",
+      question: "Which term describes a gender identity that varies over time?",
+      choices: [
+        "Cisgender",
+        "Gender fluid",
+        "Asexual",
+        "Lesbian"
+      ],
+      answer: 1,
+      explanation: "Mod 3, Page 16 defines Gender fluid as 'a gender identity which refers to a gender which varies over time.'"
+    },
+    {
+      id: 105,
+      topic: "mod3-sogie",
+      type: "mcq",
+      question: "How does 'Gender non-binary' differ from 'Gender non-conforming' in Module 3?",
+      choices: [
+        "Gender non-binary is a spectrum of gender identities not exclusively male or female; Gender non-conforming is a gender EXPRESSION that does not conform to societal expectations and gender norms",
+        "Gender non-binary refers to clothing; Gender non-conforming refers to biological hormones",
+        "Gender non-binary means cisgender; Gender non-conforming means asexual",
+        "They are identical terms for sexual attraction"
+      ],
+      answer: 0,
+      explanation: "Mod 3, Pages 13–14 distinguish Gender non-binary (spectrum of gender identities outside the male/female binary) from Gender non-conforming (gender expression not conforming to societal norms)."
+    },
+    {
+      id: 106,
+      topic: "mod3-sogie",
+      type: "tf",
+      question: "True or False: 'Gender queer' refers to a person who feels that their gender identity does not fit into the socially constructed norms associated with their sex assigned at birth.",
+      choices: ["True", "False"],
+      answer: 0,
+      explanation: "True! Mod 3, Page 15 gives this exact definition of Gender queer."
+    },
+
+    // ================= MODULE 4: HUMAN SEXUALITY (Q107–Q118) =================
+    {
+      id: 107,
+      topic: "mod4-sexuality",
+      type: "mcq",
+      question: "Which of the following is NOT one of the negative or double-standard notions on sex discussed in Module 4?",
+      choices: [
+        "Sex is Earthly (arouses 'lower natures' and carnal desires)",
+        "Sex is Sin (touching bodies for pleasure is wicked)",
+        "Sex is Dirty and Sex is Trouble",
+        "Sex is a purely scientific construct unrelated to culture"
+      ],
+      answer: 3,
+      explanation: "Mod 4, Pages 6–8 discuss four negative/double-standard notions: Sex is Earthly, Sex is Sin, Sex is Dirty, and Sex is Trouble (and Page 17 notes human sexuality is affected by culture)."
+    },
+    {
+      id: 108,
+      topic: "mod4-sexuality",
+      type: "mcq",
+      question: "In the 'Genderbread Person' model (Module 4, Page 12), how are the four aspects described?",
+      choices: [
+        "Identity ('who you think you are'), Expression ('how you demonstrate who you are'), Biological Sex ('the equipment under the hood'), and Attraction ('who you are romantically and sexually into')",
+        "Sensuality, Intimacy, Reproduction, and Sexualization",
+        "Chromosomes, Hormones, Marriage, and Occupation",
+        "Productive, Reproductive, Community, and Leisure"
+      ],
+      answer: 0,
+      explanation: "Mod 4, Pages 11–12 introduce the Genderbread Person with those four components: who you think you are (identity), how you demonstrate it (expression), equipment under the hood (sex), and who you're into (attraction)."
+    },
+    {
+      id: 109,
+      topic: "mod4-sexuality",
+      type: "mcq",
+      question: "According to the World Health Organization (WHO) definition cited in Module 4, human sexuality is influenced by:",
+      choices: [
+        "Only biological hormones and genetics",
+        "Interactions of biological, psychological, social, economic, political, cultural, legal, historical, and religious/spiritual factors",
+        "Only peer pressure during adulthood",
+        "Solely legal marriage contracts"
+      ],
+      answer: 1,
+      explanation: "Mod 4, Page 16 quotes WHO: sexuality consists of sex, gender identity/role, sexual orientation, eroticism, pleasure, intimacy, and reproduction, influenced by biological, psychological, social, economic, political, cultural, legal, historical, and religious/spiritual factors."
+    },
+    {
+      id: 110,
+      topic: "mod4-sexuality",
+      type: "tf",
+      question: "True or False: According to the WHO definition of sexuality, every single dimension of sexuality (thoughts, fantasies, behavior, reproduction, etc.) must be experienced or expressed by every person.",
+      choices: ["True", "False"],
+      answer: 1,
+      explanation: "False! Mod 4, Page 16 explicitly notes: 'Sexuality is composed of all of the mentioned dimensions, but not all of these dimensions can be experienced or expressed.'"
+    },
+    {
+      id: 111,
+      topic: "mod4-sexuality",
+      type: "mcq",
+      question: "Why is ADOLESCENCE described as the 'most critical stage of development' in Module 4?",
+      choices: [
+        "Because values are formed and become fixed at this stage alongside major bodily, emotional, social, and psychological changes and identity confusion",
+        "Because physical growth completely stops before age 12",
+        "Because adolescents never experience identity crisis or risk-taking",
+        "Because cultural norms no longer affect people after age 13"
+      ],
+      answer: 0,
+      explanation: "Mod 4, Page 18 states adolescence is the most critical stage because values are formed and become fixed, major bodily/emotional/social/psychological changes occur, causing confusion ('no longer a child, not yet an adult') and risk-taking."
+    },
+    {
+      id: 112,
+      topic: "mod4-sexuality",
+      type: "mcq",
+      question: "Which list correctly names ALL FIVE 'Circles of Sexuality' in Module 4?",
+      choices: [
+        "Sensuality, Intimacy, Sexual Identity, Sexual Health & Reproduction, and Sexualization",
+        "Sex, Gender, Orientation, Expression, and Behavior",
+        "Family, School, Church, Media, and State",
+        "Infancy, Childhood, Adolescence, Adulthood, and Senescence"
+      ],
+      answer: 0,
+      explanation: "Mod 4, Page 20 lists the 5 Circles of Sexuality: Sensuality, Intimacy, Sexual Identity, Sexual Health & Reproduction, and Sexualization."
+    },
+    {
+      id: 113,
+      topic: "mod4-sexuality",
+      type: "mcq",
+      question: "In the Circles of Sexuality, what does 'Circle 1: Sensuality' cover?",
+      choices: [
+        "Body image, awareness/feeling about one's own and others' bodies, and experiencing pleasure",
+        "Using sex to manipulate or control other people",
+        "Factual anatomy and capacity to conceive children",
+        "Emotional risk-taking and vulnerability without physical awareness"
+      ],
+      answer: 0,
+      explanation: "Mod 4, Page 21: Circle 1 (Sensuality) involves body image, awareness/feelings about bodies (attraction), and enjoying physical pleasure."
+    },
+    {
+      id: 114,
+      topic: "mod4-sexuality",
+      type: "mcq",
+      question: "Which of the following is an aspect of 'Circle 2: Sexual Intimacy'?",
+      choices: [
+        "Sharing (emotional closeness), caring, liking/loving, emotional risk-taking, and vulnerability",
+        "Flirting, seduction, sexual harassment, rape, and incest",
+        "Menstruation, contraception, and pregnancy anatomy",
+        "Biological chromosomes and puberty hormones"
+      ],
+      answer: 0,
+      explanation: "Mod 4, Page 22 defines Sexual Intimacy as the ability to be emotionally close and accept closeness in return—covering sharing, caring, loving, emotional risk-taking, and vulnerability."
+    },
+    {
+      id: 115,
+      topic: "mod4-sexuality",
+      type: "tf",
+      question: "True or False: Under Circle 3 (Sexual Identity), same-gender sexual play, crushes on same-gender adults, or fantasies around puberty are normal and are NOT necessarily related to adult sexual orientation.",
+      choices: ["True", "False"],
+      answer: 0,
+      explanation: "True! Mod 4, Page 23 explicitly highlights in all-caps that these puberty experiences are 'NORMAL AND ARE NOT NECESSARILY RELATED TO SEXUAL ORIENTATION.'"
+    },
+    {
+      id: 116,
+      topic: "mod4-sexuality",
+      type: "tf",
+      question: "True or False: According to Module 4 (Page 24), being transgender is classified as a sexual orientation.",
+      choices: ["True", "False"],
+      answer: 1,
+      explanation: "False! Mod 4, Page 24 explicitly states: 'A Transgender is an identity not a sexual orientation.'"
+    },
+    {
+      id: 117,
+      topic: "mod4-sexuality",
+      type: "mcq",
+      question: "Which Circle of Sexuality covers factual information about reproduction, reproductive/sexual anatomy, and behaviors/attitudes making sexual relationships healthy and enjoyable?",
+      choices: [
+        "Circle 1: Sensuality",
+        "Circle 2: Sexual Intimacy",
+        "Circle 4: Reproduction & Sexual Health",
+        "Circle 5: Sexualization"
+      ],
+      answer: 2,
+      explanation: "Mod 4, Page 25 defines Circle 4 (Reproduction & Sexual Health) as a person's capacity to reproduce and the behaviors, factual info, anatomy, and attitudes for healthy sexual relationships."
+    },
+    {
+      id: 118,
+      topic: "mod4-sexuality",
+      type: "mcq",
+      question: "What is 'Circle 5: Sexualization', and what spectrum of behaviors does it span?",
+      choices: [
+        "Behaving sexually to influence, manipulate, or control others ('shadowy' side), spanning from flirting and seduction to sexual harassment, rape, and incest",
+        "The healthy emotional bond between two caring partners",
+        "The biological capacity to reproduce during adulthood",
+        "Feeling good about one's own body image"
+      ],
+      answer: 0,
+      explanation: "Mod 4, Page 26 describes Sexualization as the 'shadowy' side where people behave sexually to influence, manipulate, or control others—ranging from flirting/seduction to sexual harassment, rape, and incest."
+    },
+
+    // ================= MODULE 5: GENDER THEORIES (Q119–Q132) =================
+    {
+      id: 119,
+      topic: "mod5-theories",
+      type: "mcq",
+      question: "In Module 5 (Theories), how do Macro-level and Micro-level theories differ?",
+      choices: [
+        "Macro-level relates to large-scale issues and large groups; Micro-level looks at very specific relationships between individuals or small groups",
+        "Macro-level examines individuals only; Micro-level examines global economies",
+        "Macro-level means symbolic interactionism; Micro-level means conflict theory",
+        "There is no difference between macro and micro levels"
+      ],
+      answer: 0,
+      explanation: "Mod 5, Page 2: Macro-level relates to large-scale issues and large groups of people, while Micro-level looks at specific relationships between individuals or small groups."
+    },
+    {
+      id: 120,
+      topic: "mod5-theories",
+      type: "mcq",
+      question: "What are 'Paradigms' as defined in Module 5?",
+      choices: [
+        "Philosophical and theoretical frameworks used within a discipline to formulate theories, generalizations, and experiments",
+        "Specific government laws regulating classroom instruction",
+        "Biological traits passed from parents to children",
+        "Statistical tools used only in economics"
+      ],
+      answer: 0,
+      explanation: "Mod 5, Page 2 defines Paradigms as philosophical and theoretical frameworks used within a discipline to formulate theories, generalizations, and supporting experiments."
+    },
+    {
+      id: 121,
+      topic: "mod5-theories",
+      type: "mcq",
+      question: "Which sociological theory is a MICRO-LEVEL approach focusing on communication, language, and symbols—and views even the 'self' as a changing symbol?",
+      choices: [
+        "Structural-Functionalism",
+        "Conflict Theory",
+        "Symbolic-Interactionism",
+        "Women in Development (WID)"
+      ],
+      answer: 2,
+      explanation: "Mod 5, Page 5: Symbolic-Interactionism is a micro-level theory focusing on relationships, language/symbols, and the self as a changing symbol shaped by interpreting others' reactions."
+    },
+    {
+      id: 122,
+      topic: "mod5-theories",
+      type: "mcq",
+      question: "Which proponent coined the term 'symbolic-interactionism', and which proponent is known for 'Dramaturgy'?",
+      choices: [
+        "Herbert Blumer coined the term; Erving Goffman is known for Dramaturgy (and George Herbert Mead for social construction of reality)",
+        "Karl Marx coined the term; Emile Durkheim is known for Dramaturgy",
+        "Talcott Parsons coined the term; Robert Merton is known for Dramaturgy",
+        "Max Weber coined the term; Georg Simmel is known for Dramaturgy"
+      ],
+      answer: 0,
+      explanation: "Mod 5, Page 8: George Herbert Mead (social construction of reality), Herbert Blumer (coined 'symbolic-interactionism'), Erving Goffman (Dramaturgy), plus Constructivism."
+    },
+    {
+      id: 123,
+      topic: "mod5-theories",
+      type: "mcq",
+      question: "What is 'Constructivism' as an extension of Symbolic-Interactionism?",
+      choices: [
+        "It proposes that reality is cognitively constructed through social interactions, and lasting constructs are those with widely agreed-upon meanings",
+        "It argues that society is purely biological with zero social influence",
+        "It states that conflict is always caused by warfare",
+        "It holds that social institutions never change"
+      ],
+      answer: 0,
+      explanation: "Mod 5, Page 8 defines Constructivism as an extension of symbolic interactionism proposing that reality is cognitively constructed through interactions and widely agreed-upon meanings."
+    },
+    {
+      id: 124,
+      topic: "mod5-theories",
+      type: "mcq",
+      question: "Which gender issues are specifically explained by Symbolic-Interactionism in Module 5 (Pages 9–11)?",
+      choices: [
+        "Gender stereotypes & labeling, gendered spaces & interactions, and gender identity & self-concept crisis",
+        "International trade deficits and structural adjustment loans",
+        "Rape crisis centers and maternity leave extensions",
+        "Chromosomal pairing and hormone production"
+      ],
+      answer: 0,
+      explanation: "Mod 5, Pages 9–11 apply Symbolic-Interactionism to: (1) Gender Stereotypes and Labeling, (2) Gendered Spaces and Interactions, and (3) Gender Identity and Self-Concept Crisis."
+    },
+    {
+      id: 125,
+      topic: "mod5-theories",
+      type: "mcq",
+      question: "Which theory views society as a structure with interrelated parts (family, government, school, church, market, mass media, civil society, health) designed to meet biological and social needs?",
+      choices: [
+        "Symbolic-Interactionism",
+        "Structural-Functionalism",
+        "Conflict Theory",
+        "Constructivism"
+      ],
+      answer: 1,
+      explanation: "Mod 5, Page 12 defines Structural-Functionalism as seeing society as a structure of interrelated parts designed to meet biological and social needs."
+    },
+    {
+      id: 126,
+      topic: "mod5-theories",
+      type: "mcq",
+      question: "Match the Structural-Functionalism proponent to their key concept:",
+      choices: [
+        "Emile Durkheim (institutions maintain stability); Talcott Parsons (equilibrium, 'normal' vs. 'pathological'); Robert Merton (manifest & latent functions, dysfunctions)",
+        "Karl Marx (equilibrium); Herbert Blumer (dysfunctions); Erving Goffman (class struggle)",
+        "Max Weber (manifest functions); Ludwig Gumplowicz (symbols)",
+        "George Herbert Mead (social institutions); Frankfurt School (equilibrium)"
+      ],
+      answer: 0,
+      explanation: "Mod 5, Page 13 lists: Herbert Spencer (Social Institutions), Emile Durkheim (maintaining stability), Alfred Radcliffe-Brown (function), Talcott Parsons (equilibrium, 'normal' & 'pathological'), Robert Merton (manifest/latent functions & dysfunctions)."
+    },
+    {
+      id: 127,
+      topic: "mod5-theories",
+      type: "mcq",
+      question: "How does Structural-Functionalism view the 'gendered division of labor' (and its drawback on Page 15)?",
+      choices: [
+        "As a way to efficiently organize tasks (men in physical/technical roles, women in nurturing/caregiving), though it prevents individuals from assuming comfortable, creative, self-identifying roles",
+        "As a capitalist plot that must be dismantled through violent revolution",
+        "As purely a matter of personal flirting styles in public spaces",
+        "As proof that education has no role in socialization"
+      ],
+      answer: 0,
+      explanation: "Mod 5, Page 15 ('Imprisonment from Gendered Division of Labor') explains how functionalism sees task efficiency while noting assigned roles stifle individual creativity."
+    },
+    {
+      id: 128,
+      topic: "mod5-theories",
+      type: "mcq",
+      question: "Which MACRO-LEVEL theory views society as made up of different social classes competing for limited social, material, and political resources (food, housing, employment, education, leisure)?",
+      choices: [
+        "Structural-Functionalism",
+        "Conflict Theory",
+        "Symbolic-Interactionism",
+        "Dramaturgy"
+      ],
+      answer: 1,
+      explanation: "Mod 5, Page 18 defines Conflict Theory as a macro-level approach viewing society as a competition for limited social, material, and political resources."
+    },
+    {
+      id: 129,
+      topic: "mod5-theories",
+      type: "mcq",
+      question: "Which Conflict Theory proponent expanded conflict beyond economics to inequalities in political power, social structure, social mobility, and perceived legitimacy of power?",
+      choices: [
+        "Max Weber",
+        "Herbert Spencer",
+        "Talcott Parsons",
+        "Erving Goffman"
+      ],
+      answer: 0,
+      explanation: "Mod 5, Page 21 highlights Max Weber (political power, social structure, mobility, legitimacy of power), along with Karl Marx, Ludwig Gumplowicz, Georg Simmel, and the Frankfurt School."
+    },
+    {
+      id: 130,
+      topic: "mod5-theories",
+      type: "mcq",
+      question: "Which group developed 'Critical Theory' to explain what is wrong in current social reality, identify change agents, and provide practical goals for social transformation?",
+      choices: [
+        "The Frankfurt School",
+        "The Chicago School",
+        "The Functionalist Guild",
+        "The UN General Assembly"
+      ],
+      answer: 0,
+      explanation: "Mod 5, Page 21: The Frankfurt School developed Critical Theory to address structural issues causing inequality and provide practical goals for social transformation."
+    },
+    {
+      id: 131,
+      topic: "mod5-theories",
+      type: "mcq",
+      question: "Which set of FIVE gender issues is explained by Conflict Theory in Module 5 (Pages 22–26)?",
+      choices: [
+        "Gender pay gap, Division of labor, Gender-based violence, Reproductive rights, and Political representation",
+        "Chromosomes, Hormones, Body image, Sensuality, and Sexual play",
+        "Maternal mortality, Food rationing, Birthing roads, and Hilots",
+        "HGDG scoring, GMEF, GeRL Ka Ba, and GAD budgets"
+      ],
+      answer: 0,
+      explanation: "Mod 5, Pages 22–26 apply Conflict Theory to: Gender pay gap, Division of labor, Gender-based violence, Reproductive rights, and Political representation."
+    },
+    {
+      id: 132,
+      topic: "mod5-theories",
+      type: "tf",
+      question: "True or False: According to Georg Simmel under Conflict Theory, conflict can actually help integrate and stabilize society.",
+      choices: ["True", "False"],
+      answer: 0,
+      explanation: "True! Mod 5, Page 21 explicitly notes: 'Georg Simmel - conflict can help integrate and stabilize the society.'"
+    },
+
+    // ================= MODULE 8: DEVELOPMENT, MDGs/SDGs & PH LAWS (Q133–Q150) =================
+    {
+      id: 133,
+      topic: "mod8-dev-laws",
+      type: "mcq",
+      question: "In Module 8, how does a 'Gender Issue' differ from a 'Gender Concern'?",
+      choices: [
+        "A gender issue arises from gender roles characterized by unequal burden of work and unequal distribution of resources (central to development); a gender concern involves concerns on women that do not necessarily entail problems for development programs",
+        "A gender issue affects men only; a gender concern affects women only",
+        "A gender issue is legally criminal; a gender concern is purely biological",
+        "There is no difference between the two terms"
+      ],
+      answer: 0,
+      explanation: "Mod 8, Page 2 defines Gender Issues (unequal burden of work & unequal distribution of resources, central to development) vs. Gender Concerns (concerns on women not necessarily entailing problems for development programs)."
+    },
+    {
+      id: 134,
+      topic: "mod8-dev-laws",
+      type: "mcq",
+      question: "Which 1994 conference in Cairo, Egypt produced the paradigm shift that population policies should no longer be equated merely with family planning, but placed in the context of sustainable development and women's advancement?",
+      choices: [
+        "1994 International Conference on Population and Development (ICPD)",
+        "1992 UNCED Earth Summit",
+        "1995 World Summit on Social Development (WSSD)",
+        "1974 World Population Conference"
+      ],
+      answer: 0,
+      explanation: "Mod 8, Pages 7 & 10: The 1994 ICPD in Cairo (180 countries, 1,200 NGOs) shifted population policy away from narrow family planning to sustainable development and empowering women as decision-makers."
+    },
+    {
+      id: 135,
+      topic: "mod8-dev-laws",
+      type: "mcq",
+      question: "Which 1995 conference declared that poverty is not just economic and social inequity but also gender inequity, highlighting the 'feminization of poverty'?",
+      choices: [
+        "1995 World Summit on Social Development (WSSD)",
+        "1948 Universal Declaration of Human Rights",
+        "1965 Belgrade World Population Conference",
+        "2012 Rio+20 Conference"
+      ],
+      answer: 0,
+      explanation: "Mod 8, Page 8: The 1995 WSSD stated poverty is also gender inequity and women's economic and political empowerment is necessary to address the increasing feminization of poverty."
+    },
+    {
+      id: 136,
+      topic: "mod8-dev-laws",
+      type: "mcq",
+      question: "Compare the Millennium Development Goals (MDGs) and the Sustainable Development Goals (SDGs):",
+      choices: [
+        "MDGs: 8 goals (2000 Millennium Declaration, 191 states, target 2015, MDG 3 on gender equality); SDGs: 17 goals (born Rio 2012, adopted 2015, target 2030, 'Leave No One Behind', SDG 5 on Gender Equality)",
+        "MDGs: 17 goals targeting 2030; SDGs: 8 goals targeting 2015",
+        "MDGs were created in 2015; SDGs were created in 1948",
+        "Neither MDGs nor SDGs include a specific goal on gender equality"
+      ],
+      answer: 0,
+      explanation: "Mod 8, Pages 14–24: MDGs = 8 goals (Sept 8, 2000, 191 states, target 2015, MDG #3); SDGs = 17 goals (born Rio 2012, adopted 2015, target 2030, 'Leave No One Behind', SDG #5)."
+    },
+    {
+      id: 137,
+      topic: "mod8-dev-laws",
+      type: "mcq",
+      question: "Under Memorandum Circular 2020-05, which statement about the minimum 5% GAD Budget (Section 36(a) of MCW) is TRUE?",
+      choices: [
+        "It may be drawn from MOOE, CO, and/or PS; compliance is determined by agency as a whole (not per regional unit); NEP is used for regular agencies while COB is used for GOCCs",
+        "It must come exclusively from Capital Outlay (CO) and never from PS or MOOE",
+        "Every individual regional or field office must independently reach 5% even if the central agency already exceeds 5%",
+        "GPBs below 5% are automatically approved by PCW without review"
+      ],
+      answer: 0,
+      explanation: "Mod 8, Pages 35–39: The ≥5% GAD budget may be drawn from MOOE, CO, and/or PS; compliance is measured by agency (based on NEP, or COB for GOCCs); GPBs below 5% are not reviewed/endorsed by PCW."
+    },
+    {
+      id: 138,
+      topic: "mod8-dev-laws",
+      type: "mcq",
+      question: "Using the Harmonized Gender and Development Guidelines (HGDG) for budget attribution (MC 2020-05), what is the minimum HGDG score required for a program/project to be eligible, and what amount is attributable if a ₱50 million program scores 16.5 out of 20?",
+      choices: [
+        "Minimum score 4.0; 16.5/20 = 82.5% → ₱41,250,000.00 attributable to GAD",
+        "Minimum score 10.0; 16.5/20 = 82.5% → ₱8,250,000.00 attributable to GAD",
+        "Minimum score 4.0; 16.5/20 = 50% → ₱25,000,000.00 attributable to GAD",
+        "No minimum score required; 100% of any project is automatically attributed"
+      ],
+      answer: 0,
+      explanation: "Mod 8, Pages 41–42: Programs scoring below 4.0 are ineligible. Formula: (16.5 / 20) × 100% = 82.5%; 82.5% × ₱50,000,000 = ₱41,250,000.00."
+    },
+    {
+      id: 139,
+      topic: "mod8-dev-laws",
+      type: "tf",
+      question: "True or False: Under MC 2020-05, direct GAD activities of an agency must still be subjected to HGDG assessment before being included in the GAD Plan and Budget.",
+      choices: ["True", "False"],
+      answer: 1,
+      explanation: "False! Mod 8, Page 40 explicitly states: 'Direct GAD activities of the agency shall no longer be subjected to the HGDG assessment' (only major programs/projects being attributed use HGDG)."
+    },
+    {
+      id: 140,
+      topic: "mod8-dev-laws",
+      type: "mcq",
+      question: "Which Philippine law prohibits discrimination with respect to terms and conditions of employment (e.g., promotion, training, benefits) solely on the basis of sex?",
+      choices: [
+        "RA 6725",
+        "RA 6949",
+        "RA 7882",
+        "RA 8505"
+      ],
+      answer: 0,
+      explanation: "Mod 8, Page 44: RA 6725 (Prohibition on Discrimination Against Women) bans employment discrimination in promotion, training, and benefits solely on account of sex."
+    },
+    {
+      id: 141,
+      topic: "mod8-dev-laws",
+      type: "mcq",
+      question: "What does RA 6949 declare on March 8 of every year?",
+      choices: [
+        "National Women's Day as a special working holiday",
+        "Anti-Sexual Harassment Day as a non-working holiday",
+        "Expanded Maternity Leave Day",
+        "International Population Day"
+      ],
+      answer: 0,
+      explanation: "Mod 8, Pages 45–46: RA 6949 declares March 8 every year as National Women's Day, a special working holiday."
+    },
+    {
+      id: 142,
+      topic: "mod8-dev-laws",
+      type: "mcq",
+      question: "Match the pre-2000 Philippine gender/protection laws (RA 7610, RA 7882, RA 7877) to their subject matter:",
+      choices: [
+        "RA 7610 = Special Protection of Children Against Abuse/Exploitation; RA 7882 = Assistance to Women in Micro & Cottage Businesses; RA 7877 = Anti-Sexual Harassment Act of 1995",
+        "RA 7610 = Micro Business Assistance; RA 7882 = Anti-Rape Law; RA 7877 = Child Protection",
+        "RA 7610 = Anti-Trafficking; RA 7882 = National Women's Day; RA 7877 = Expanded Maternity Leave",
+        "RA 7610 = VAWC; RA 7882 = Magna Carta of Women; RA 7877 = WID Act"
+      ],
+      answer: 0,
+      explanation: "Mod 8, Pages 48–51: RA 7610 (Child Abuse/Exploitation), RA 7882 (Women in Micro & Cottage Businesses), RA 7877 (Anti-Sexual Harassment Act, signed Feb 14, 1995)."
+    },
+    {
+      id: 143,
+      topic: "mod8-dev-laws",
+      type: "mcq",
+      question: "What is the key difference between RA 8353 (1997) and RA 8505 (1998)?",
+      choices: [
+        "RA 8353 is the Anti-Rape Law of 1997 (punishing carnal knowledge by force, threat, intimidation, fraudulent machination, or grave abuse of authority); RA 8505 is the Rape Victim Assistance and Protection Act of 1998 (mandating a rape crisis center in every province and city)",
+        "RA 8353 mandates rape crisis centers; RA 8505 defines child pornography",
+        "RA 8353 covers workplace sexual harassment; RA 8505 covers micro-business loans",
+        "RA 8353 was repealed by RA 8505 in 1998"
+      ],
+      answer: 0,
+      explanation: "Mod 8, Pages 52–53: RA 8353 = Anti-Rape Law of 1997 (reclusion perpetua/life imprisonment); RA 8505 = Rape Victim Assistance and Protection Act of 1998 (rape crisis center in every province & city)."
+    },
+    {
+      id: 144,
+      topic: "mod8-dev-laws",
+      type: "mcq",
+      question: "Which pair of post-2000 laws addresses Anti-Trafficking in Persons (2003) and Anti-Violence Against Women and Their Children (2004)?",
+      choices: [
+        "RA 9208 (Anti-Trafficking in Persons Act of 2003) and RA 9262 (Anti-VAWC Act of 2004)",
+        "RA 9710 (2003) and RA 11210 (2004)",
+        "RA 6725 (2003) and RA 6949 (2004)",
+        "RA 7192 (2003) and EO 273 (2004)"
+      ],
+      answer: 0,
+      explanation: "Mod 8, Pages 54–55: RA 9208 = Anti-Trafficking in Persons Act of 2003; RA 9262 = Anti-Violence Against Women and their Children Act of 2004."
+    },
+    {
+      id: 145,
+      topic: "mod8-dev-laws",
+      type: "mcq",
+      question: "Under RA 9710 (Magna Carta of Women), what gender balance is targeted for third-level government positions, and what minimum women composition is required in development planning and program implementation?",
+      choices: [
+        "50-50 gender balance in third-level government positions; at least 40% women in all levels of development planning and program implementation",
+        "30-70 balance in third-level positions; at least 10% in development planning",
+        "100% women in third-level positions; 25% in development planning",
+        "No numerical targets are specified in RA 9710"
+      ],
+      answer: 0,
+      explanation: "Mod 8, Page 59: RA 9710 targets a 50-50 gender balance in third-level government positions (within 5 years) and at least 40% women in all levels of development planning and program implementation."
+    },
+    {
+      id: 146,
+      topic: "mod8-dev-laws",
+      type: "mcq",
+      question: "Under RA 9710 (Magna Carta of Women), how much special leave benefit with full pay is granted to women employees who undergo surgery caused by gynecological disorders, and what is the service requirement?",
+      choices: [
+        "Two (2) months with full pay, provided they have rendered at least 6 months of continuous aggregate employment service for the last 12 months",
+        "15 days with half pay, with no prior service requirement",
+        "105 days with full pay, available only to solo parents",
+        "6 months unpaid leave after 5 years of service"
+      ],
+      answer: 0,
+      explanation: "Mod 8, Page 60: RA 9710 grants 2 months leave with full pay for gynecological surgery, provided at least 6 months continuous aggregate service in the last 12 months."
+    },
+    {
+      id: 147,
+      topic: "mod8-dev-laws",
+      type: "tf",
+      question: "True or False: Under the Magna Carta of Women (RA 9710), expelling or prohibiting enrollment of women students and faculty due to pregnancy out of marriage is outlawed.",
+      choices: ["True", "False"],
+      answer: 0,
+      explanation: "True! Mod 8, Page 62 explicitly states that expulsion, non-readmission, prohibiting enrollment, and other discrimination against women students and faculty due to pregnancy out of marriage is outlawed."
+    },
+    {
+      id: 148,
+      topic: "mod8-dev-laws",
+      type: "mcq",
+      question: "Which of the following is ALSO a salient feature of RA 9710 (Magna Carta of Women) in Module 8?",
+      choices: [
+        "Non-discrimination in military/police promotions and pay, non-derogatory portrayal of women in media/film, and equal status for men and women in land titling, stewardship contracts, and patents",
+        "Exemption of women from paying income tax",
+        "Mandatory retirement at age 45 for female public servants",
+        "Restricting land titles solely to male heads of household"
+      ],
+      answer: 0,
+      explanation: "Mod 8, Pages 61, 63–64 cover military/police equality, non-discriminatory media portrayal, and equal status in land titling, stewardship contracts, and patents."
+    },
+    {
+      id: 149,
+      topic: "mod8-dev-laws",
+      type: "mcq",
+      question: "Under RA 11210 (105-Day Expanded Maternity Leave Law), what benefits are provided beyond the 105 days of paid maternity leave?",
+      choices: [
+        "An option to extend for an additional 30 days of unpaid leave, plus an additional 15 days of paid maternity leave for female solo parents",
+        "Only 60 days paid leave (78 days for C-section) with no extension",
+        "30 days of paid paternity leave and no solo-parent benefit",
+        "15 days unpaid leave only"
+      ],
+      answer: 0,
+      explanation: "Mod 8, Pages 65–66: RA 11210 extends the previous 60/78-day leave to 105 days paid, adds an optional 30-day unpaid extension, and grants an additional 15 days paid leave to female solo parents."
+    },
+    {
+      id: 150,
+      topic: "mod8-dev-laws",
+      type: "mcq",
+      question: "Under Executive Order No. 273 (Philippine Plan for Gender-Responsive Development, 1995–2025), government agencies and GOCCs at all levels are directed to incorporate GAD concerns in:",
+      choices: [
+        "Annual agency plans, medium/long-term development plans, sectoral performance assessment reports, and public investment plans",
+        "Only private-sector corporate annual reports",
+        "Only local barangay fiesta budgets",
+        "Only university entrance examinations"
+      ],
+      answer: 0,
+      explanation: "Mod 8, Page 30: EO 273 directs all agencies, bureaus, offices, and GOCCs at national, sub-national, and local levels to include GAD concerns in annual plans, medium/long-term plans, performance reports, and public investment plans."
     }
   ],
 
@@ -1109,10 +2203,221 @@ const GNS_DATA = {
       topic: "other-gad",
       front: "De Jure vs. De Facto Equality (Substantive Equality)",
       back: "• De jure = equality in law (on paper / statutes)\n• De facto = equality in practice / actual reality\n• Substantive Equality (Magna Carta of Women) requires BOTH + equality in outcomes."
+    },
+
+    // --- Module 1: Legal Basis & Paradigms (5 cards) ---
+    {
+      topic: "mod1-legal",
+      front: "CMO No. 01, Series of 2015 — 5 Procedures in HEIs",
+      back: "1. GAD Focal Point System (GFPS)\n2. GAD Plan and Budget (GPB ≥ 5% of total budget)\n3. GAD Resource Center (started by NCRFW, now PCW)\n4. Gender-Responsive Curricular Programs (GRCP)\n5. Gender-Responsive Research Programs (GRRP)"
+    },
+    {
+      topic: "mod1-legal",
+      front: "UN-CEDAW (1979) & BPFA (1995)",
+      back: "• UN-CEDAW: 'International Bill of Rights for Women' (preamble + 30 articles). Adopted 1979; PH signed July 15, 1980; ratified Aug 5, 1981. Art. 1 bans sex discrimination regardless of marital status.\n• BPFA (Sept 1995): Resulted from 4th UN World Conference on Women."
+    },
+    {
+      topic: "mod1-legal",
+      front: "1987 Constitution & RA 9710 (CHED Mandates)",
+      back: "• Art. II, Sec. 14: State recognizes women's role in nation-building & fundamental equality.\n• Art. XIV, Sec. 4: Reasonable supervision/regulation of educational institutions.\n• RA 9710 (MCW Sept 2009; guidelines March 2010): Mandated CHED for gender-sensitive curricula, gender-fair materials, capacity-building, and scholarships."
+    },
+    {
+      topic: "mod1-legal",
+      front: "Paradigm Shift: WID → WAD → GAD",
+      back: "• WID (1970s–80s): Integration & welfare; PD 633 (1975) created NCRFW.\n• WAD (late 1980s): Economic contribution; EO 348 (1989) PDPW 1989–92; caused 'double burden'.\n• GAD (1990s–Present): Relations & structural change; RA 7192 (1992), EO 273 (1995 PPGD), RA 9710 (2009 5% budget)."
+    },
+    {
+      topic: "mod1-legal",
+      front: "Why WAD Shifted to GAD",
+      back: "WAD focused on women in isolation, creating a 'double burden' (paid work + full unpaid domestic labor). GAD shifted focus to unequal gender relations/power dynamics and gender mainstreaming across all laws, budgets, and projects."
+    },
+
+    // --- Module 2: Basic Gender Concepts (5 cards) ---
+    {
+      topic: "mod2-concepts",
+      front: "Sex vs. Gender",
+      back: "• Sex: Biological (XY vs XX chromosomes, Androgen/Testosterone vs Estrogen/Progesterone, Penis/Testes vs Vagina/Ovary; maleness/femaleness).\n• Gender: Expectations associated with the two sexes; socially learned behavior (masculinity/femininity)."
+    },
+    {
+      topic: "mod2-concepts",
+      front: "Traditional Traits & Gender Role Socialization",
+      back: "• Female traits: Submissiveness, modesty, nurturance.\n• Male traits: Aggressiveness, arrogance, strength.\n• Socialization: Learning/internalizing culturally approved thinking, feeling, behaving.\n• 5 Shaping Agents: Family, School, Church, Media, State."
+    },
+    {
+      topic: "mod2-concepts",
+      front: "How Gender Roles Are Maintained & Changed",
+      back: "• 3 Aspects: Position in hierarchy, prescribed behaviors, proper relationship between roles.\n• Gender roles are NOT inborn—they are LEARNED, thus they DO CHANGE!\n• Once internalized: Reinforced, Maintained, and Sanctioned by social control."
+    },
+    {
+      topic: "mod2-concepts",
+      front: "Public vs. Private Divide & Childbearing vs. Childrearing",
+      back: "• Childbearing is biologically female, but childrearing & housekeeping need not be.\n• Women: Private/home sphere (paid work = extension of domestic role, less valued).\n• Men: Public sphere (paid work/politics; sexual orientation questioned in women's fields)."
+    },
+    {
+      topic: "mod2-concepts",
+      front: "6 Manifestations of Gender Bias",
+      back: "1. Marginalization\n2. Subordination\n3. Multiple burden\n4. Gender stereotyping\n5. Violence against women/person\n6. Effects on Personhood"
+    },
+
+    // --- Module 3: SOGIE (5 cards) ---
+    {
+      topic: "mod3-sogie",
+      front: "Sexual Orientation & Its 3 Major Dimensions",
+      back: "Physical, romantic, emotional, aesthetic attraction to others (YAFS5 Manual).\n3 Dimensions:\n1. Sexual attraction\n2. Sexual behavior\n3. Self-identification (e.g., lesbian, gay, bisexual)"
+    },
+    {
+      topic: "mod3-sogie",
+      front: "5 Common Sexual Orientation Terms",
+      back: "• Lesbian: Women attracted primarily to women\n• Gay: Men attracted primarily to men\n• Bisexual: Attracted to both men and women\n• Asexual: Little/no sexual desire (may want nonsexual romance)\n• Pansexual: Open to all sexual orientations & gender identities"
+    },
+    {
+      topic: "mod3-sogie",
+      front: "Gender Identity, Trans & Cisgender",
+      back: "• Gender Identity: Internal sense of being man, woman, neither, both, or other.\n• Transwoman: Assigned male at birth (AMAB).\n• Transman: Assigned female at birth (AFAB).\n• Cisgender/Cis: Non-trans; exclusively identifies with sex assigned at birth."
+    },
+    {
+      topic: "mod3-sogie",
+      front: "Non-Binary vs. Non-Conforming",
+      back: "• Gender non-binary: Spectrum of gender identities outside the male/female binary.\n• Gender non-conforming: Gender EXPRESSION that does not conform to societal expectations/norms."
+    },
+    {
+      topic: "mod3-sogie",
+      front: "Gender Queer vs. Gender Fluid",
+      back: "• Gender queer: Feels their gender identity does not fit socially constructed norms for their birth-assigned sex.\n• Gender fluid: A gender identity that varies over time."
+    },
+
+    // --- Module 4: Human Sexuality (5 cards) ---
+    {
+      topic: "mod4-sexuality",
+      front: "4 Negative / Double-Standard Notions on Sex",
+      back: "1. Sex is Earthly (lower carnal desires)\n2. Sex is Sin (pleasure is wicked)\n3. Sex is Dirty (genitals/bodies are unclean)\n4. Sex is Trouble (causes embarrassment, dishonors family)"
+    },
+    {
+      topic: "mod4-sexuality",
+      front: "The Genderbread Person (4 Aspects)",
+      back: "1. Gender Identity: Who you think you are\n2. Gender Expression: How you demonstrate who you are\n3. Biological Sex: 'The equipment under the hood'\n4. Sexual/Romantic Attraction: Who you are romantically and sexually into"
+    },
+    {
+      topic: "mod4-sexuality",
+      front: "WHO Definition of Sexuality & Adolescence",
+      back: "• WHO: Encompasses sex, gender identity/role, orientation, eroticism, pleasure, intimacy, reproduction—shaped by biological, psychological, social, economic, political, cultural, legal, historical, religious/spiritual factors (not all dimensions need be experienced).\n• Adolescence: Most critical stage where values become fixed; identity crisis & risk-taking."
+    },
+    {
+      topic: "mod4-sexuality",
+      front: "Circles of Sexuality (1–3): Sensuality, Intimacy, Identity",
+      back: "1. Sensuality: Body image, body awareness & pleasure.\n2. Sexual Intimacy: Emotional closeness (sharing, caring, loving, emotional risk-taking, vulnerability).\n3. Sexual Identity: Sense of being male/female + orientation. Puberty same-gender play/crushes are normal. Transgender = identity, NOT orientation."
+    },
+    {
+      topic: "mod4-sexuality",
+      front: "Circles of Sexuality (4–5): Reproduction & Sexualization",
+      back: "4. Reproduction & Sexual Health: Capacity to reproduce, anatomy, factual info, healthy relationship behaviors.\n5. Sexualization: 'Shadowy' side—behaving sexually to influence, manipulate, or control others (flirting, seduction, sexual harassment, rape, incest)."
+    },
+
+    // --- Module 5: Gender Theories (5 cards) ---
+    {
+      topic: "mod5-theories",
+      front: "Theory, Macro vs. Micro Level, & Paradigms",
+      back: "• Theory: Explains how two or more facts relate.\n• Macro-level: Large-scale issues & large groups.\n• Micro-level: Specific relationships between individuals or small groups.\n• Paradigms: Philosophical/theoretical frameworks within a discipline."
+    },
+    {
+      topic: "mod5-theories",
+      front: "Symbolic-Interactionism (Micro-Level)",
+      back: "• Meaning exchanged via language & symbols; even the 'self' is a changing symbol.\n• Proponents: Mead (social construction of reality), Blumer (coined term), Goffman (Dramaturgy), Constructivism.\n• Gender issues: Stereotypes/labeling, gendered spaces, gender identity & self-concept crisis."
+    },
+    {
+      topic: "mod5-theories",
+      front: "Structural-Functionalism (Macro-Level)",
+      back: "• Society = interrelated parts (family, govt, school, church, market, media, civil society, health) meeting needs.\n• Proponents: Spencer, Durkheim (stability), Radcliffe-Brown (function), Parsons (equilibrium), Merton (manifest/latent functions, dysfunctions).\n• Gender issues: Family/education dysfunctions, gendered division of labor, institutionalized inequalities."
+    },
+    {
+      topic: "mod5-theories",
+      front: "Conflict Theory (Macro-Level) & Proponents",
+      back: "• Society = social classes competing for limited resources.\n• Proponents: Marx (social conflict), Gumplowicz (war/conquest), Weber (political power/mobility/legitimacy), Simmel (conflict can integrate/stabilize), Frankfurt School (Critical Theory)."
+    },
+    {
+      topic: "mod5-theories",
+      front: "5 Gender Issues Explained by Conflict Theory",
+      back: "1. Gender pay gap\n2. Division of labor (unpaid domestic vs paid work)\n3. Gender-based violence (control & dominance)\n4. Reproductive rights (contested autonomy)\n5. Political representation (male-dominated institutions)"
+    },
+
+    // --- Module 8: Development, MDGs/SDGs & PH Laws (5 cards) ---
+    {
+      topic: "mod8-dev-laws",
+      front: "Gender Issue vs. Gender Concern & UN Milestones",
+      back: "• Gender Issue: Unequal burden of work & resource distribution (central to development).\n• Gender Concern: Concerns on women not necessarily entailing development problems.\n• UN Milestones: 1948 UDHR Art. 2; 1979 CEDAW; 1992 UNCED; 1993 Human Rights Conf; 1994 Cairo ICPD (sustainable dev paradigm shift); 1995 WSSD (feminization of poverty)."
+    },
+    {
+      topic: "mod8-dev-laws",
+      front: "8 MDGs (2000–2015) vs. 17 SDGs (2015–2030)",
+      back: "• MDGs: 8 goals (Sept 8, 2000, 191 states, target 2015); MDG #3 = Promote gender equality & empower women.\n• SDGs: 17 Global Goals (born Rio 2012, adopted 2015, target 2030, 'Leave No One Behind'); SDG #5 = Gender Equality."
+    },
+    {
+      topic: "mod8-dev-laws",
+      front: "MC 2020-05: 5% GAD Budget & HGDG Attribution",
+      back: "• ≥5% of agency total budget (MOOE/CO/PS); checked at agency level (NEP for agencies, COB for GOCCs).\n• Direct GAD activities do NOT need HGDG.\n• Major programs use HGDG (must score ≥ 4.0 to be eligible): (HGDG Score / Total) × 100% × Program Budget."
+    },
+    {
+      topic: "mod8-dev-laws",
+      front: "Key PH Gender Laws (RA 6725 to RA 9262)",
+      back: "• RA 6725: Bans sex discrimination in employment\n• RA 6949: March 8 National Women's Day\n• RA 7192: WID & Nation Building Act\n• RA 7610: Child Abuse/Exploitation protection\n• RA 7882: Women in Micro/Cottage Businesses\n• RA 7877: Anti-Sexual Harassment (Feb 14, 1995)\n• RA 8353 / 8505: Anti-Rape (1997) & Rape Crisis Centers (1998)\n• RA 9208 / 9262: Anti-Trafficking (2003) & Anti-VAWC (2004)"
+    },
+    {
+      topic: "mod8-dev-laws",
+      front: "RA 9710 (MCW) Salient Features & RA 11210",
+      back: "• RA 9710: 50-50 3rd-level govt / ≥40% planning; 2 mos paid gynecological surgery leave (≥6 mos service in last 12 mos); military/police equality; bans expelling pregnant unmarried students/faculty; non-derogatory media; equal land titling.\n• RA 11210: 105-Day Expanded Maternity Leave (+30 days unpaid option; +15 days paid for female solo parents)."
     }
   ],
 
   reviewer: [
+    {
+      topic: "mod1-legal",
+      title: "Mod. 1: Legal Basis & Paradigm Shifts (WID → WAD → GAD)",
+      bullets: [
+        "<strong>CMO No. 01, s. 2015:</strong> CHED GAD Policies &amp; Guidelines for HEIs. 5 Procedures: <em>GFPS</em> (GAD Focal Point System), <em>GPB</em> (≥5% budget), <em>GAD Resource Center</em> (NCRFW → PCW), <em>GRCP</em> (Curricular Programs), <em>GRRP</em> (Research Programs).",
+        "<strong>International Mandates:</strong> <em>UN-CEDAW</em> (adopted 1979, PH signed 1980, ratified 1981; International Bill of Rights for Women; 30 articles; Art. 1 bans sex discrimination regardless of marital status) &amp; <em>BPFA</em> (Sept 1995, 4th UN World Conference on Women).",
+        "<strong>Constitutional &amp; Statutory Mandates:</strong> <em>1987 Constitution</em> Art. II Sec. 14 (equality before the law) &amp; Art. XIV Sec. 4 (CHED supervision); <em>RA 7192</em> (1992); <em>RA 9710</em> Magna Carta of Women (Sept 2009; March 2010 guidelines mandating CHED).",
+        "<strong>Paradigm Shift:</strong> <em>WID</em> (1970s–80s integration/welfare, PD 633 NCRFW 1975) → <em>WAD</em> (late 1980s economic contribution, EO 348 PDPW 1989–92, created 'double burden') → <em>GAD</em> (1990s–present structural power &amp; mainstreaming, RA 7192, EO 273 PPGD 1995–2025, RA 9710)."
+      ]
+    },
+    {
+      topic: "mod2-concepts",
+      title: "Mod. 2: Basic Gender Concepts & Socialization",
+      bullets: [
+        "<strong>Sex (Biological):</strong> XY/XX chromosomes, Androgen (testosterone) vs. Estrogen (progesterone), Penis/Testes vs. Vagina/Ovary; maleness &amp; femaleness.",
+        "<strong>Gender (Socially Learned):</strong> Expectations associated with the two sexes; masculinity (aggressiveness, arrogance, strength) &amp; femininity (submissiveness, modesty, nurturance).",
+        "<strong>Socialization:</strong> Shaped by <em>Family, School, Church, Media, State</em>. 3 Aspects: hierarchy position, prescribed behaviors, proper relationship between roles. Gender roles are <strong>learned, not inborn—so they can change</strong>; once internalized they are reinforced, maintained, and sanctioned.",
+        "<strong>Public/Private Divide &amp; Bias:</strong> Childbearing is biological, childrearing/housekeeping need not be female-only. Traditional roles deny women work/achievement/power and deny men nurturant/emotive life. <strong>6 Manifestations of Gender Bias:</strong> Marginalization, Subordination, Multiple burden, Gender stereotyping, Violence against women/person, Effects on Personhood."
+      ]
+    },
+    {
+      topic: "mod3-sogie",
+      title: "Mod. 3: SOGIE (Sexual Orientation, Gender Identity & Expression)",
+      bullets: [
+        "<strong>Sexual Orientation (YAFS5):</strong> Physical, romantic, emotional, aesthetic attraction. <strong>3 Dimensions:</strong> Sexual attraction, Sexual behavior, Self-identification.",
+        "<strong>Orientation Terms:</strong> <em>Lesbian</em> (women → women), <em>Gay</em> (men → men), <em>Bisexual</em> (both men &amp; women), <em>Asexual</em> (little/no sexual desire; may desire nonsexual romance), <em>Pansexual</em> (open to all orientations &amp; gender identities).",
+        "<strong>Gender Identity:</strong> Internal sense of being man, woman, neither, both, or other. <em>Transwoman</em> = assigned male at birth; <em>Transman</em> = assigned female at birth; <em>Cisgender/Cis</em> = identifies with sex assigned at birth.",
+        "<strong>Other Terms:</strong> <em>Gender non-binary</em> (identities outside male/female binary), <em>Gender non-conforming</em> (expression outside norms), <em>Gender queer</em> (identity outside birth-sex norms), <em>Gender fluid</em> (identity varies over time)."
+      ]
+    },
+    {
+      topic: "mod4-sexuality",
+      title: "Mod. 4: Human Sexuality & The 5 Circles of Sexuality",
+      bullets: [
+        "<strong>Negative Notions &amp; Genderbread Person:</strong> 'Sex is Earthly, Sin, Dirty, Trouble.' Genderbread Person: Identity (who you think you are), Expression (how you show it), Biological Sex ('equipment under the hood'), Attraction (who you're into).",
+        "<strong>WHO Definition &amp; Adolescence:</strong> Influenced by biological, psychological, social, economic, political, cultural, legal, historical, religious/spiritual factors (not all dimensions need be experienced). <em>Adolescence</em> = most critical stage where values become fixed.",
+        "<strong>5 Circles of Sexuality:</strong> (1) <em>Sensuality</em> (body image &amp; pleasure), (2) <em>Sexual Intimacy</em> (sharing, caring, loving, emotional risk-taking, vulnerability), (3) <em>Sexual Identity</em> (puberty same-gender play/crushes normal; <strong>Transgender is an identity, not a sexual orientation</strong>), (4) <em>Reproduction &amp; Sexual Health</em>, (5) <em>Sexualization</em> ('shadowy' side: flirting, seduction, harassment, rape, incest)."
+      ]
+    },
+    {
+      topic: "mod5-theories",
+      title: "Mod. 5: Gender Theories (Interactionism, Functionalism, Conflict)",
+      bullets: [
+        "<strong>Foundations:</strong> Theory (explains how facts relate); <em>Macro-level</em> (large-scale groups) vs. <em>Micro-level</em> (individuals/small groups); <em>Paradigms</em> (theoretical frameworks).",
+        "<strong>Symbolic-Interactionism (Micro):</strong> Symbols, language, self as changing symbol. Proponents: <em>Mead</em> (social construction of reality), <em>Blumer</em> (coined term), <em>Goffman</em> (Dramaturgy), <em>Constructivism</em>. Issues: stereotypes/labeling, gendered spaces, self-concept crisis.",
+        "<strong>Structural-Functionalism (Macro):</strong> Interrelated parts (family, govt, school, church, market, media, civil society, health). Proponents: <em>Spencer, Durkheim, Radcliffe-Brown, Parsons</em> (equilibrium), <em>Merton</em> (manifest/latent functions, dysfunctions). Issues: family/education dysfunctions, gendered division of labor, institutionalized inequalities.",
+        "<strong>Conflict Theory (Macro):</strong> Competition for limited resources. Proponents: <em>Marx, Gumplowicz, Weber</em> (power/mobility/legitimacy), <em>Simmel</em> (conflict can integrate/stabilize), <em>Frankfurt School</em> (Critical Theory). Issues: gender pay gap, division of labor, GBV, reproductive rights, political representation."
+      ]
+    },
     {
       topic: "ga-basics",
       title: "1. Gender Analysis: Definition & Purpose (Deck 6)",
@@ -1177,6 +2482,17 @@ const GNS_DATA = {
         "<strong>Women Empowerment:</strong> Opportunities, services, and human rights giving women equal access to ownership, management, and control of production, material, and informational resources. Women mobilize to overcome discrimination and act as <em>agents of development</em> (not just beneficiaries).",
         "<strong>Gender and Development (GAD):</strong> Participatory, empowering, equitable, sustainable, free from violence, respectful of human rights, supportive of self-determination &amp; human potential.",
         "<strong>5 Aims of GAD:</strong> (1) Gender equality as fundamental value in development choices, (2) Transform social/economic/political structures, (3) Question validity of ascribed gender roles, (4) Women as active agents not passive recipients, (5) Women organizing &amp; participating in political processes to strengthen legal rights."
+      ]
+    },
+    {
+      topic: "mod8-dev-laws",
+      title: "Mod. 8: Development Policies, MDGs/SDGs, GAD Budget & PH Laws",
+      bullets: [
+        "<strong>Gender as a Development Issue:</strong> Half the population is female; special needs from sex roles; <em>Gender Issue</em> (unequal burden of work &amp; resource distribution) vs. <em>Gender Concern</em>.",
+        "<strong>UN Milestones &amp; Goals:</strong> 1948 UDHR Art. 2; 1992 UNCED; 1993 Human Rights; 1994 Cairo ICPD (sustainable dev paradigm shift); 1995 WSSD (feminization of poverty). <em>8 MDGs</em> (2000–2015, MDG #3) → <em>17 SDGs</em> (Rio 2012, adopted 2015–2030, 'Leave No One Behind', SDG #5).",
+        "<strong>MC 2020-05 &amp; 5% GAD Budget:</strong> ≥5% (MOOE/CO/PS) at agency level (NEP for agencies, COB for GOCCs). Direct GAD activities skip HGDG; attributed programs need HGDG ≥ <strong>4.0</strong> (e.g., 16.5/20 = 82.5% × ₱50M = ₱41.25M).",
+        "<strong>PH Laws:</strong> <em>RA 6725</em> (employment discrimination), <em>RA 6949</em> (March 8 National Women's Day), <em>RA 7192</em> (WID), <em>RA 7610</em> (child abuse), <em>RA 7882</em> (micro/cottage businesses), <em>RA 7877</em> (Anti-Sexual Harassment, Feb 14, 1995), <em>RA 8353</em> (Anti-Rape 1997), <em>RA 8505</em> (Rape Crisis Centers 1998), <em>RA 9208</em> (Anti-Trafficking 2003), <em>RA 9262</em> (VAWC 2004).",
+        "<strong>RA 9710 (MCW) &amp; RA 11210:</strong> 50-50 3rd-level govt / ≥40% planning; 2 mos paid gynecological surgery leave (≥6 mos service in last 12 mos); military/police equality; bans expelling pregnant unmarried students/faculty; equal land titling. <em>RA 11210:</em> 105 days paid maternity leave (+30 days unpaid option; +15 days paid for female solo parents)."
       ]
     }
   ]
