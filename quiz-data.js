@@ -2625,5 +2625,580 @@ const GNS_DATA = {
         "<strong>RA 9710 (MCW) &amp; RA 11210:</strong> 50-50 3rd-level govt / ≥40% planning; 2 mos paid gynecological surgery leave (≥6 mos service in last 12 mos); military/police equality; bans expelling pregnant unmarried students/faculty; equal land titling. <em>RA 11210:</em> 105 days paid maternity leave (+30 days unpaid option; +15 days paid for female solo parents)."
       ]
     }
+  ],
+
+  glossaryCategories: [
+    { id: "laws", label: "Laws & Mandates" },
+    { id: "theorists", label: "Theorists & Paradigms" },
+    { id: "concepts", label: "Concepts, SOGIE & Sexuality" },
+    { id: "tools", label: "Tools & Approaches" }
+  ],
+
+  glossary: [
+    // ==================== LAWS & MANDATES ====================
+    {
+      term: "CMO No. 01, Series of 2015",
+      def: "CHED issuance establishing Policies and Guidelines on Gender and Development (GAD) in CHED and Higher Education Institutions (HEIs), covering GFPS, GPB (≥5%), GAD Resource Centers, GRCP, and GRRP.",
+      category: "laws",
+      module: "Mod 1"
+    },
+    {
+      term: "UN-CEDAW (1979)",
+      def: "Convention on the Elimination of All Forms of Discrimination Against Women — known as the 'International Bill of Rights for Women' (preamble + 30 articles). Adopted 1979; Philippines signed July 15, 1980, ratified Aug 5, 1981, entered into force Sept 3, 1981. Article 1 bans sex-based discrimination regardless of marital status.",
+      category: "laws",
+      module: "Mod 1"
+    },
+    {
+      term: "Beijing Platform for Action / BPFA (Sept 1995)",
+      def: "Agenda for women's empowerment resulting from the Fourth UN World Conference on Women, aimed at removing obstacles to women's full participation in public and private decision-making.",
+      category: "laws",
+      module: "Mod 1"
+    },
+    {
+      term: "1987 Constitution — Article II, Section 14",
+      def: "Declares that the State recognizes the role of women in nation-building and shall ensure the fundamental equality before the law of women and men.",
+      category: "laws",
+      module: "Mod 1"
+    },
+    {
+      term: "1987 Constitution — Article XIV, Section 4",
+      def: "Establishes the State's power to exercise reasonable supervision and regulation of all educational institutions — the constitutional basis for CHED's GAD mainstreaming mandate.",
+      category: "laws",
+      module: "Mod 1"
+    },
+    {
+      term: "Presidential Decree (PD) No. 633 (1975)",
+      def: "Created the National Commission on the Role of Filipino Women (NCRFW, now the Philippine Commission on Women / PCW) to oversee women's integration under the WID era.",
+      category: "laws",
+      module: "Mod 1"
+    },
+    {
+      term: "Executive Order (EO) No. 348 (1989)",
+      def: "Approved the Philippine Development Plan for Women (PDPW) 1989–1992, a roadmap addressing women's economic and social contributions during the WAD era.",
+      category: "laws",
+      module: "Mod 1"
+    },
+    {
+      term: "Executive Order (EO) No. 273 (1995)",
+      def: "Adopted the Philippine Plan for Gender-Responsive Development (PPGD) 1995–2025, directing all national/local government agencies and GOCCs to incorporate GAD into annual, medium/long-term, and investment plans.",
+      category: "laws",
+      module: "Mod 1 & 8"
+    },
+    {
+      term: "Memorandum Circular (MC) 2020-05",
+      def: "Guidelines for FY 2021 GAD Plans and Budgets (GPBs): requires at least 5% GAD budget (from MOOE, CO, and/or PS) at the agency level based on NEP (or COB for GOCCs), and sets HGDG attribution rules (minimum score 4.0).",
+      category: "laws",
+      module: "Mod 8"
+    },
+    {
+      term: "RA 6725 — Prohibition on Discrimination Against Women",
+      def: "Prohibits discrimination in terms and conditions of employment (promotion, training opportunities, and benefits) solely on the basis of sex.",
+      category: "laws",
+      module: "Mod 8"
+    },
+    {
+      term: "RA 6949 — National Women's Day",
+      def: "Declares March 8 of every year as National Women's Day, a special working holiday for government agencies, GOCCs, LGUs, and the private sector.",
+      category: "laws",
+      module: "Mod 8"
+    },
+    {
+      term: "RA 7192 (1992) — Women in Development and Nation-Building Act",
+      def: "Promotes integration of women as full and equal partners of men in development, directs agencies to revise regulations to remove gender bias, and bridged the shift to GAD.",
+      category: "laws",
+      module: "Mod 1 & 8"
+    },
+    {
+      term: "RA 7610 — Special Protection of Children Act",
+      def: "Provides stronger deterrence and special protection of children against child abuse, exploitation, and discrimination.",
+      category: "laws",
+      module: "Mod 8"
+    },
+    {
+      term: "RA 7882 — Assistance to Women in Micro & Cottage Businesses",
+      def: "Provides assistance to Filipino women in owning, operating, and managing micro and cottage business enterprises.",
+      category: "laws",
+      module: "Mod 8"
+    },
+    {
+      term: "RA 7877 (Feb 14, 1995) — Anti-Sexual Harassment Act of 1995",
+      def: "Criminalizes sexual favors demanded as a condition in employment, education, or training environments, or whose refusal diminishes opportunities.",
+      category: "laws",
+      module: "Mod 8"
+    },
+    {
+      term: "RA 8353 (1997) — The Anti-Rape Law of 1997",
+      def: "Punishes carnal knowledge through force, threat, intimidation, fraudulent machination, or grave abuse of authority (punishable up to reclusion perpetua or life imprisonment).",
+      category: "laws",
+      module: "Mod 8"
+    },
+    {
+      term: "RA 8505 (1998) — Rape Victim Assistance and Protection Act",
+      def: "Mandates government agencies and NGOs to establish and operate a rape crisis center in every province and city to assist victims in recovery and litigation.",
+      category: "laws",
+      module: "Mod 8"
+    },
+    {
+      term: "RA 9208 (2003) — Anti-Trafficking in Persons Act",
+      def: "Institutes policies, support mechanisms, and penalties to eliminate trafficking in persons, especially women and children.",
+      category: "laws",
+      module: "Mod 8"
+    },
+    {
+      term: "RA 9262 (2004) — Anti-VAWC Act",
+      def: "Anti-Violence Against Women and Their Children Act of 2004 — protects women and their children from physical, sexual, psychological, and economic abuse.",
+      category: "laws",
+      module: "Mod 8"
+    },
+    {
+      term: "RA 9710 (Sept 2009) — Magna Carta of Women (MCW)",
+      def: "Comprehensive women's human rights law translating CEDAW locally. Establishes substantive equality (de jure, de facto, outcomes), 5% GAD budget, 50-50 3rd-level govt balance, ≥40% planning participation, 2-month paid gynecological surgery leave (≥6 mos service in last 12 mos), military/police equality, ban on expelling pregnant unmarried students/faculty, non-derogatory media portrayal, and equal land titling.",
+      category: "laws",
+      module: "Mod 1, 7 & 8"
+    },
+    {
+      term: "RA 11210 — 105-Day Expanded Maternity Leave Law",
+      def: "Extends paid maternity leave from 60 days (78 for C-section) to 105 days, with an option for 30 extra days unpaid leave, plus an extra 15 days paid leave for female solo parents.",
+      category: "laws",
+      module: "Mod 8"
+    },
+    {
+      term: "1948 UDHR (Article 2)",
+      def: "Universal Declaration of Human Rights — proclaims everyone is entitled to all rights and freedoms without distinction of race, colour, sex, etc.",
+      category: "laws",
+      module: "Mod 8"
+    },
+    {
+      term: "1992 UNCED (Earth Summit)",
+      def: "United Nations Conference on Environment and Development — links environmental sustainability, poverty eradication, and gender equality.",
+      category: "laws",
+      module: "Mod 8"
+    },
+    {
+      term: "1993 UN Human Rights Conference",
+      def: "Affirmed that women's rights are human rights in both private and public domains.",
+      category: "laws",
+      module: "Mod 8"
+    },
+    {
+      term: "1994 ICPD (Cairo, Egypt)",
+      def: "International Conference on Population and Development — paradigm shift placing population inside sustainable development (not just family planning) and empowering women over reproductive decisions.",
+      category: "laws",
+      module: "Mod 8"
+    },
+    {
+      term: "1995 WSSD (World Summit on Social Development)",
+      def: "Recognized poverty is also gender inequity and emphasized women's economic and political empowerment to counter the feminization of poverty.",
+      category: "laws",
+      module: "Mod 8"
+    },
+    {
+      term: "UN World Population Conferences (1954–1994)",
+      def: "Evolution of global population focus: 1954 Rome (pop growth), 1965 Belgrade (fertility policy), 1974 (World Population Plan of Action), 1984 Mexico City (socio-economic impact), 1994 Cairo ICPD (sustainable development).",
+      category: "laws",
+      module: "Mod 8"
+    },
+    {
+      term: "MDGs (2000–2015)",
+      def: "8 Millennium Development Goals adopted by 191 states in Sept 2000 (target 2015) to end human poverty; MDG #3 = Promote gender equality and empower women.",
+      category: "laws",
+      module: "Mod 8"
+    },
+    {
+      term: "SDGs (2015–2030)",
+      def: "17 Sustainable Development Goals ('Global Goals', born Rio 2012, adopted 2015, target 2030) anchored on 'Leave No One Behind'; SDG #5 = Gender Equality.",
+      category: "laws",
+      module: "Mod 8"
+    },
+
+    // ==================== THEORISTS & PARADIGMS ====================
+    {
+      term: "Theory & Paradigms",
+      def: "Theory = a general statement explaining how facts relate and work together. Paradigms = philosophical and theoretical frameworks used in a discipline to formulate theories and experiments.",
+      category: "theorists",
+      module: "Mod 5"
+    },
+    {
+      term: "Macro-level vs. Micro-level",
+      def: "Macro-level = analyzes large-scale social issues and large groups (Structural-Functionalism, Conflict Theory). Micro-level = analyzes specific interactions between individuals or small groups (Symbolic-Interactionism).",
+      category: "theorists",
+      module: "Mod 5"
+    },
+    {
+      term: "WID — Women in Development (1970s–1980s)",
+      def: "Early paradigm focused on integrating women into existing economies via welfare, health, and education without changing underlying social structures (marked by PD 633 creating NCRFW in 1975).",
+      category: "theorists",
+      module: "Mod 1"
+    },
+    {
+      term: "WAD — Women and Development (Late 1980s)",
+      def: "Recognized women were already active economic actors whose domestic/informal labor was undervalued (marked by EO 348 / PDPW 1989–1992). Women-only projects often created a 'double burden.'",
+      category: "theorists",
+      module: "Mod 1"
+    },
+    {
+      term: "GAD Paradigm (1990s–Present)",
+      def: "Shifted from 'women' alone to gender relations and unequal power dynamics, using gender mainstreaming across all laws, budgets, and programs (RA 7192, EO 273, RA 9710).",
+      category: "theorists",
+      module: "Mod 1"
+    },
+    {
+      term: "Pre-WID / WID / GAD Policy Matrix",
+      def: "Historical progression of international agency policies: 1940s–60s Pre-WID Welfare → 1970s WID Equity & Anti-Poverty → 1980s–90s WID Efficiency → 1990s GAD Efficiency, Equity, and Anti-Poverty.",
+      category: "theorists",
+      module: "Mod 8"
+    },
+    {
+      term: "Symbolic-Interactionism (Micro-Level)",
+      def: "Focuses on individual relationships and exchange of meaning via language and symbols; views the 'self' as a changing symbol; explains gender stereotypes/labeling, gendered spaces, and identity crisis.",
+      category: "theorists",
+      module: "Mod 5"
+    },
+    {
+      term: "George Herbert Mead",
+      def: "Proponent of Symbolic-Interactionism — known for the social construction of reality through human interaction.",
+      category: "theorists",
+      module: "Mod 5"
+    },
+    {
+      term: "Herbert Blumer",
+      def: "Proponent of Symbolic-Interactionism — coined the term 'symbolic-interactionism.'",
+      category: "theorists",
+      module: "Mod 5"
+    },
+    {
+      term: "Erving Goffman",
+      def: "Proponent of Symbolic-Interactionism — developed Dramaturgy (viewing social interaction like theatrical performance).",
+      category: "theorists",
+      module: "Mod 5"
+    },
+    {
+      term: "Constructivism",
+      def: "Extension of Symbolic-Interactionism proposing that reality is cognitively constructed by humans, and lasting social constructs are those with widely agreed-upon meanings.",
+      category: "theorists",
+      module: "Mod 5"
+    },
+    {
+      term: "Structural-Functionalism (Macro-Level)",
+      def: "Views society as a structure of interrelated institutions (family, govt, school, church, market, mass media, civil society, health) working together to meet needs and maintain stability.",
+      category: "theorists",
+      module: "Mod 5"
+    },
+    {
+      term: "Herbert Spencer",
+      def: "Proponent of Structural-Functionalism — focused on Social Institutions.",
+      category: "theorists",
+      module: "Mod 5"
+    },
+    {
+      term: "Emile Durkheim",
+      def: "Proponent of Structural-Functionalism — explained how social institutions work together to maintain social stability.",
+      category: "theorists",
+      module: "Mod 5"
+    },
+    {
+      term: "Alfred Radcliffe-Brown",
+      def: "Proponent of Structural-Functionalism — emphasized the concept of social 'function.'",
+      category: "theorists",
+      module: "Mod 5"
+    },
+    {
+      term: "Talcott Parsons",
+      def: "Proponent of Structural-Functionalism — focused on social equilibrium and distinguishing 'normal' vs. 'pathological' states.",
+      category: "theorists",
+      module: "Mod 5"
+    },
+    {
+      term: "Robert Merton",
+      def: "Proponent of Structural-Functionalism — distinguished manifest (intended) functions, latent (unintended) functions, and dysfunctions.",
+      category: "theorists",
+      module: "Mod 5"
+    },
+    {
+      term: "Conflict Theory (Macro-Level)",
+      def: "Views society as social classes competing for limited social, material, and political resources; explains gender pay gap, division of labor, gender-based violence, reproductive rights, and political representation.",
+      category: "theorists",
+      module: "Mod 5"
+    },
+    {
+      term: "Karl Marx",
+      def: "Proponent of Conflict Theory — focused on social conflict and class/economic exploitation.",
+      category: "theorists",
+      module: "Mod 5"
+    },
+    {
+      term: "Ludwig Gumplowicz",
+      def: "Proponent of Conflict Theory — argued that war and conquest are the basis of civilization.",
+      category: "theorists",
+      module: "Mod 5"
+    },
+    {
+      term: "Max Weber",
+      def: "Proponent of Conflict Theory — added that inequalities in political power, social structure, social mobility, and perceived legitimacy of power also drive conflict.",
+      category: "theorists",
+      module: "Mod 5"
+    },
+    {
+      term: "Georg Simmel",
+      def: "Proponent of Conflict Theory — argued that conflict can actually help integrate and stabilize society.",
+      category: "theorists",
+      module: "Mod 5"
+    },
+    {
+      term: "Frankfurt School (Critical Theory)",
+      def: "Conflict Theory thinkers who developed Critical Theory to diagnose structural inequality, identify change agents, and set practical goals for social transformation.",
+      category: "theorists",
+      module: "Mod 5"
+    },
+    {
+      term: "PH Administrations GAD Thrusts",
+      def: "Marcos (1975–86): organizing women & eliminating discriminatory laws → Aquino (1986–92): advocacy & dev planning → Ramos (1992–98): enabling mechanisms & budgeting → Estrada (1998–2000): tooling/institutional mechanisms → Arroyo (2000+): more tools & M&E.",
+      category: "theorists",
+      module: "Mod 8"
+    },
+
+    // ==================== CONCEPTS, SOGIE & SEXUALITY ====================
+    {
+      term: "Sex vs. Gender",
+      def: "Sex = biological attributes (XY/XX chromosomes, Androgen vs. Estrogen, Penis/Testes vs. Vagina/Ovary; maleness/femaleness). Gender = socially learned behavior and expectations (masculinity/femininity).",
+      category: "concepts",
+      module: "Mod 2"
+    },
+    {
+      term: "Traditional Femininity vs. Masculinity Traits",
+      def: "Traditional female traits: submissiveness, modesty, nurturance. Traditional male traits: aggressiveness, arrogance, strength.",
+      category: "concepts",
+      module: "Mod 2"
+    },
+    {
+      term: "Gender Role Socialization & 5 Agents",
+      def: "Process of learning and internalizing culturally approved ways of thinking, feeling, and behaving. Shaped by 5 agents: Family, School, Church, Media, and State — then reinforced, maintained, and sanctioned.",
+      category: "concepts",
+      module: "Mod 2"
+    },
+    {
+      term: "Public vs. Private Divide",
+      def: "Confines women to home/family (with paid work treated as less-valued domestic extensions) and men to paid work/politics (whose orientation is questioned in women's fields). Childbearing is biological, childrearing/housekeeping is not.",
+      category: "concepts",
+      module: "Mod 2"
+    },
+    {
+      term: "6 Manifestations of Gender Bias",
+      def: "(1) Marginalization, (2) Subordination, (3) Multiple burden, (4) Gender stereotyping, (5) Violence against women/person, and (6) Effects on Personhood.",
+      category: "concepts",
+      module: "Mod 2"
+    },
+    {
+      term: "Sexual Orientation & 3 Dimensions",
+      def: "A person's physical, romantic, emotional, or aesthetic attraction to others (YAFS5). 3 Major Dimensions: Sexual attraction, Sexual behavior, and Self-identification.",
+      category: "concepts",
+      module: "Mod 3"
+    },
+    {
+      term: "Lesbian, Gay & Bisexual",
+      def: "Lesbian = women primarily attracted to women; Gay = men primarily attracted to men; Bisexual = individuals attracted to both men and women.",
+      category: "concepts",
+      module: "Mod 3"
+    },
+    {
+      term: "Asexual & Pansexual",
+      def: "Asexual = experiences little or no sexual desire (may still desire nonsexual romantic connection). Pansexual = open to attraction to all sexual orientations and/or gender identities.",
+      category: "concepts",
+      module: "Mod 3"
+    },
+    {
+      term: "Gender Identity",
+      def: "One's internal sense of being a man, woman, neither of these, both, or other genders — which may differ from the sex assigned at birth.",
+      category: "concepts",
+      module: "Mod 3"
+    },
+    {
+      term: "Trans (Transwoman & Transman) vs. Cisgender",
+      def: "Trans = gender identity/expression differs from cultural expectations of birth sex (Transwoman = assigned male at birth; Transman = assigned female at birth). Cisgender/Cis = non-trans; identifies exclusively with birth sex.",
+      category: "concepts",
+      module: "Mod 3"
+    },
+    {
+      term: "Gender Non-Binary vs. Gender Non-Conforming",
+      def: "Gender non-binary = spectrum of gender identities outside the exclusive male/female binary. Gender non-conforming = gender EXPRESSION that does not conform to societal expectations/norms.",
+      category: "concepts",
+      module: "Mod 3"
+    },
+    {
+      term: "Gender Queer & Gender Fluid",
+      def: "Gender queer = feels their gender identity does not fit socially constructed norms for birth sex. Gender fluid = a gender identity that varies over time.",
+      category: "concepts",
+      module: "Mod 3"
+    },
+    {
+      term: "4 Negative / Double-Standard Notions on Sex",
+      def: "Sex is Earthly (lower carnal nature), Sex is Sin (pleasure is wicked), Sex is Dirty (genitals/bodies unclean), and Sex is Trouble (embarrassment, family dishonor).",
+      category: "concepts",
+      module: "Mod 4"
+    },
+    {
+      term: "The Genderbread Person (v4)",
+      def: "Visual model mapping Brain = Gender Identity, Heart = Attraction, Outline = Gender Expression, Pelvis = Anatomical Sex (Female, Intersex, Male). Key rule: Identity ≠ Expression ≠ Sex; Gender ≠ Sexual Orientation.",
+      category: "concepts",
+      module: "Mod 4"
+    },
+    {
+      term: "WHO Definition of Sexuality & Adolescence",
+      def: "Encompasses sex, gender identity/role, orientation, eroticism, pleasure, intimacy, and reproduction shaped by bio-psycho-socio-cultural-legal-spiritual factors (not all dimensions need be experienced). Adolescence = most critical stage where values become fixed.",
+      category: "concepts",
+      module: "Mod 4"
+    },
+    {
+      term: "Circle 1: Sensuality",
+      def: "Body image, awareness and feelings about one's own and others' bodies (attraction), and experiencing physical pleasure.",
+      category: "concepts",
+      module: "Mod 4"
+    },
+    {
+      term: "Circle 2: Sexual Intimacy",
+      def: "Ability to be emotionally close to another person and accept closeness in return — involving sharing, caring, loving, emotional risk-taking, and vulnerability.",
+      category: "concepts",
+      module: "Mod 4"
+    },
+    {
+      term: "Circle 3: Sexual Identity",
+      def: "Understanding of who one is sexually. Same-gender play/crushes around puberty are normal and not necessarily related to orientation. Note: Transgender is an identity, NOT a sexual orientation.",
+      category: "concepts",
+      module: "Mod 4"
+    },
+    {
+      term: "Circle 4: Reproduction & Sexual Health",
+      def: "Capacity to reproduce, factual anatomical information, and behaviors/attitudes that make sexual relationships healthy and enjoyable.",
+      category: "concepts",
+      module: "Mod 4"
+    },
+    {
+      term: "Circle 5: Sexualization",
+      def: "The 'shadowy' side of sexuality — behaving sexually to influence, manipulate, or control others (spanning flirting and seduction to sexual harassment, rape, and incest).",
+      category: "concepts",
+      module: "Mod 4"
+    },
+    {
+      term: "Alexander Lowen Quote",
+      def: "'Sexuality is not a leisure or part-time activity. It is a way of being.' (Module 4, Page 28).",
+      category: "concepts",
+      module: "Mod 4"
+    },
+
+    // ==================== TOOLS & APPROACHES ====================
+    {
+      term: "Gender Analysis",
+      def: "Data & Information + Analysis + Gender Perspective = Gender Analysis. A tool for achieving gender equality conducted at the start of planning to uncover gaps between women, men, girls, and boys.",
+      category: "tools",
+      module: "Deck 6"
+    },
+    {
+      term: "GFPS, GPB, GRC, GRCP & GRRP (CMO 01)",
+      def: "5 CHED GAD procedures: GFPS = GAD Focal Point System; GPB = GAD Plan & Budget (≥5%); GRC = GAD Resource Center (started under NCRFW); GRCP = Gender-Responsive Curricular Programs; GRRP = Gender-Responsive Research Programs.",
+      category: "tools",
+      module: "Mod 1"
+    },
+    {
+      term: "GAM (Gender Analysis Matrix)",
+      def: "Household and community level gender analysis tool used alongside gender gaps and the 24-hour activity profile.",
+      category: "tools",
+      module: "Deck 6"
+    },
+    {
+      term: "HGDG (Harmonized GAD Guidelines)",
+      def: "Project/program level gender analysis tool; also used under MC 2020-05 to attribute major program budgets to GAD (programs scoring below 4.0 are ineligible).",
+      category: "tools",
+      module: "Deck 6 & 8"
+    },
+    {
+      term: "GMEF & GeRL Ka Ba Self Assessment",
+      def: "Organization/institution level gender analysis tools: PCW's Gender Mainstreaming Evaluation Framework (GMEF) and Gender-responsive LGUs (GeRL Ka Ba) Self Assessment.",
+      category: "tools",
+      module: "Deck 6"
+    },
+    {
+      term: "24-Hour Activity Profile",
+      def: "Household/community tool tracking daily time use across 4 categories: Productive, Reproductive, Community work, and Leisure (workshop columns: Activities, Time, Time Spent, Gender Roles).",
+      category: "tools",
+      module: "Deck 6"
+    },
+    {
+      term: "Productive vs. Reproductive Roles",
+      def: "Productive = goods/services for consumption/trade usually with cash value (wage work, cash crops, construction, fishing). Reproductive = household/family care, values & traditions — crucial to survival yet often devalued.",
+      category: "tools",
+      module: "Deck 6"
+    },
+    {
+      term: "Access vs. Control",
+      def: "Access = ability to USE a resource. Control = ability to MAKE DECISIONS about who uses and benefits from the resource.",
+      category: "tools",
+      module: "Deck 6"
+    },
+    {
+      term: "4 Guiding Domains & Situational Analysis",
+      def: "4 Domains: Roles & Responsibilities, Participation & Power, Resources, Capacities & Vulnerabilities. 4 Situational Steps: (1) Differential situation → (2) Roles → (3) Access to resources → (4) Impact.",
+      category: "tools",
+      module: "Deck 6"
+    },
+    {
+      term: "4 Hunger Coping Mechanisms",
+      def: "(1) Dietary changes (less preferred/cheaper food), (2) Food-seeking (collecting wild foods), (3) Reducing household members (sending members away), and (4) Rationing (limiting/skipping meals).",
+      category: "tools",
+      module: "Deck 6"
+    },
+    {
+      term: "Gender Issue vs. Gender Concern",
+      def: "Gender Issue = arises from gender roles with unequal work burden and unequal resource distribution (central to development). Gender Concern = concerns on women not necessarily entailing development program problems.",
+      category: "tools",
+      module: "Mod 8"
+    },
+    {
+      term: "PGN vs. SGN",
+      def: "PGN = Practical Gender Needs (immediate daily survival/living needs). SGN = Strategic Gender Needs (long-term transformation of unequal gender roles and power).",
+      category: "tools",
+      module: "Mod 8"
+    },
+    {
+      term: "Gender Sensitivity (UNIFEM, 2007)",
+      def: "Skills, knowledge, and attitudes to acknowledge and make gender differences/inequalities visible (spectrum: gender negative → gender transformative). Mental framework questioning assumptions; does not necessarily transform unequal relations long-term.",
+      category: "tools",
+      module: "Deck 7"
+    },
+    {
+      term: "Gender Mainstreaming",
+      def: "Strategy integrating women's and men's concerns/experiences into design, implementation, monitoring, and evaluation across all spheres; assesses implications of any planned action at all levels.",
+      category: "tools",
+      module: "Deck 7"
+    },
+    {
+      term: "Rights-Based Approach (RBA)",
+      def: "Recognizes every human being both as a person and as a rights-holder, securing freedom, well-being, and dignity within human rights standards, duties, and obligations.",
+      category: "tools",
+      module: "Deck 7"
+    },
+    {
+      term: "Social Protection (4 Components)",
+      def: "Policies/programs reducing poverty & vulnerability and enhancing women's status/rights via 4 components: (1) Labor market programs, (2) Social insurance, (3) Social welfare, (4) Social safety nets.",
+      category: "tools",
+      module: "Deck 7"
+    },
+    {
+      term: "Gender Equality & Substantive Equality",
+      def: "Gender Equality = equal conditions to realize full human potential; all humans free & equal in dignity and rewards. Substantive Equality (MCW) = de jure (law) + de facto (practice) + equality in outcomes.",
+      category: "tools",
+      module: "Deck 7"
+    },
+    {
+      term: "Women Empowerment",
+      def: "Provision of opportunities, services, and rights for equal ownership, management, and control of resources; women mobilize to overcome discrimination and act as active AGENTS of development, not passive beneficiaries.",
+      category: "tools",
+      module: "Deck 7"
+    },
+    {
+      term: "Gender and Development (GAD) — Aims",
+      def: "Participatory, empowering, equitable, sustainable, violence-free, rights-respecting development. 5 Aims: equality as core value, transform structures, question ascribed gender roles, women as active agents, political organizing for legal rights.",
+      category: "tools",
+      module: "Deck 7"
+    }
   ]
 };

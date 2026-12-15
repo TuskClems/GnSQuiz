@@ -20,5 +20,6 @@ Once GitHub Pages is enabled (Settings → Pages → Branch: `main` / `/ (root)`
 - **Practice & Exam Modes** with topic score breakdown and **Drill Missed Questions**
 - **55 Tap-to-Flip Flashcards** with mastery tracking
 - **🔑 Answers Tab** with collapsible **"Show Answer & Explanation ▾"** dropdowns, search, and topic filters
+- **📚 Title & Definition Glossary** (in-app **Glossary** tab + standalone [`glossary.html`](https://tuskclems.github.io/GnSQuiz/glossary.html)) covering all laws/RAs, theorists, paradigms, SOGIE/sexuality concepts, and tools
 - **Quick Study Reviewer** summarizing all 12 sections across all 8 modules
 - **Mobile-First Design** with large thumb-friendly tap targets, dark/light mode, and saved progress

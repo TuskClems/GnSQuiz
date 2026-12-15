@@ -22,7 +22,10 @@
     // Answer Key
     akTopic: "all",
     akQuery: "",
-    akShowAll: false
+    akShowAll: false,
+    // Glossary
+    glCategory: "all",
+    glQuery: ""
   };
 
   // DOM Elements
@@ -476,6 +479,74 @@
     });
   }
 
+  // ==================== GLOSSARY ====================
+  function getGlossaryCatLabel(catId) {
+    const c = (GNS_DATA.glossaryCategories || []).find((x) => x.id === catId);
+    return c ? c.label : catId;
+  }
+
+  function buildGlCatPills() {
+    const container = $("glCatPills");
+    const items = GNS_DATA.glossary || [];
+    const pills = [
+      { id: "all", label: `All (${items.length})` },
+      ...(GNS_DATA.glossaryCategories || []).map((c) => ({
+        id: c.id,
+        label: `${c.label} (${items.filter((g) => g.category === c.id).length})`
+      }))
+    ];
+    container.innerHTML = "";
+    pills.forEach((p) => {
+      const btn = document.createElement("button");
+      btn.className = "topic-pill" + (state.glCategory === p.id ? " active" : "");
+      btn.textContent = p.label;
+      btn.addEventListener("click", () => {
+        state.glCategory = p.id;
+        buildGlCatPills();
+        renderGlossary();
+      });
+      container.appendChild(btn);
+    });
+  }
+
+  function renderGlossary() {
+    const list = $("glossaryList");
+    const allItems = GNS_DATA.glossary || [];
+    let items = allItems;
+
+    if (state.glCategory !== "all") {
+      items = items.filter((g) => g.category === state.glCategory);
+    }
+
+    const qStr = state.glQuery.trim().toLowerCase();
+    if (qStr) {
+      items = items.filter(
+        (g) =>
+          g.term.toLowerCase().includes(qStr) ||
+          g.def.toLowerCase().includes(qStr) ||
+          g.module.toLowerCase().includes(qStr)
+      );
+    }
+
+    $("glCount").textContent = `Showing ${items.length} of ${allItems.length} terms`;
+    list.innerHTML = "";
+
+    items.forEach((g) => {
+      const card = document.createElement("article");
+      card.className = "gl-card";
+      card.innerHTML = `
+        <div class="gl-card-top">
+          <span class="topic-tag">${escapeHtml(getGlossaryCatLabel(g.category))}</span>
+          <span class="gl-mod">${escapeHtml(g.module)}</span>
+        </div>
+        <p class="gl-line">
+          <span class="gl-term">${escapeHtml(g.term)}</span><span class="gl-sep">—</span><span class="gl-def">${escapeHtml(g.def)}</span>
+        </p>
+      `;
+      list.appendChild(card);
+    });
+  }
+
   // ==================== REVIEWER ====================
   function renderReviewer() {
     const list = $("reviewerList");
@@ -653,6 +724,12 @@
       });
     });
 
+    // Glossary search
+    $("glSearch").addEventListener("input", (e) => {
+      state.glQuery = e.target.value;
+      renderGlossary();
+    });
+
     // Enable vertical mouse-wheel scrolling for horizontal topic bars on narrow desktop windows
     document.querySelectorAll(".topic-scroll").forEach((el) => {
       el.addEventListener(
@@ -678,5 +755,7 @@
   initFlashcards(false);
   buildAkTopicPills();
   renderAnswerKey();
+  buildGlCatPills();
+  renderGlossary();
   renderReviewer();
 })();

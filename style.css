@@ -860,6 +860,71 @@ button {
   color: var(--text);
 }
 
+/* Glossary (Title & Definition) */
+.gl-meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.gl-standalone-link,
+.back-link {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.gl-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.gl-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 13px 15px;
+  box-shadow: var(--shadow);
+}
+
+.gl-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.gl-mod {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.gl-line {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.gl-term {
+  font-weight: 800;
+  color: var(--text);
+}
+
+.gl-sep {
+  color: var(--primary);
+  font-weight: 800;
+  margin: 0 5px;
+}
+
+.gl-def {
+  color: var(--text-muted);
+}
+
 /* Reviewer */
 .reviewer-intro {
   margin-bottom: 14px;
